@@ -1,0 +1,62 @@
+[
+  {
+    "source": "idk.mp4",
+    "destination": "idk.mp4",
+    "originalBytes": 189888326,
+    "webBytes": 145511698
+  },
+  {
+    "source": "360.mp4",
+    "destination": "world.mp4",
+    "originalBytes": 38713430,
+    "webBytes": 38713371
+  },
+  {
+    "source": "LIEM - MCK.mp4",
+    "destination": "liem.mp4",
+    "originalBytes": 7993028,
+    "webBytes": 7992969
+  },
+  {
+    "source": "Một Cái Ôm - MCK.mp4",
+    "destination": "mot-cai-om.mp4",
+    "originalBytes": 8281239,
+    "webBytes": 8281180
+  },
+  {
+    "source": "Nếu Như Ta Chẳng Còn - MCK (ft. A$AP Ướt Mi).mp4",
+    "destination": "neu-nhu-ta-chang-con.mp4",
+    "originalBytes": 10598902,
+    "webBytes": 10598843
+  },
+  {
+    "source": "NGUYỄN VĂN MƯỜI - MCK (OFFICIAL MUSIC VIDEO).mp4",
+    "destination": "nguyen-van-muoi.mp4",
+    "originalBytes": 63520123,
+    "webBytes": 44333948
+  },
+  {
+    "source": "Wtf Bby I'm Lit - MCK.mp4",
+    "destination": "wtf-bby.mp4",
+    "originalBytes": 9391174,
+    "webBytes": 9391115
+  },
+  {
+    "source": "XA XÔI - MCK ft. OBITO (OFFICIAL MUSIC VIDEO).mp4",
+    "destination": "xa-xoi.mp4",
+    "originalBytes": 125523491,
+    "webBytes": 16983200
+  },
+  {
+    "source": "NHÌN KẺ THÙ CỦA TAO - MCK (OFFICIAL MUSIC VIDEO).mp4",
+    "destination": "nhin-ke-thu.mp4",
+    "originalBytes": 89623440,
+    "webBytes": 9037172
+  },
+  {
+    "source": "OANH M = THUOC - MCK (OFFICIAL MUSIC VIDEO).mp4",
+    "destination": "oanh-m-thuoc.mp4",
+    "originalBytes": 83470957,
+    "webBytes": 12275109
+  }
+]

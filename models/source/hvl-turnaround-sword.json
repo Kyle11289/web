@@ -1,0 +1,13 @@
+{
+  "source": "hvl-sword-turnaround-reference.png",
+  "vertices": 18487,
+  "faces": 18401,
+  "dimensions": [
+    0.8070000410079956,
+    0.4234831929206848,
+    9.58198356628418
+  ],
+  "closed": true,
+  "material": "separate blade / black steel armour / bevel / recessed joint PBR materials",
+  "method": "Reference guard with explicit diamond blade, solid overlapping forearm armour, palm and separately articulated five-finger gauntlet; inferred sculpture."
+}

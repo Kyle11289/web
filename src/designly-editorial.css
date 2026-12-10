@@ -1,0 +1,1810 @@
+/* Prevent 4px horizontal overflow from parallax hero / galleries while preserving sticky */
+html, body {
+    overflow-x: clip;
+}
+
+#conflict,
+.hero.conflict-hero,
+.identity-section {
+    overflow-x: clip;
+}
+
+/* Crisp frosted sticky navigation (eliminates text bleed-through & top fade wash-out) */
+#root nav[aria-label="Điều hướng chính"] {
+    background: rgba(8, 8, 8, .88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, .07);
+}
+
+#root [data-mood='light'] nav[aria-label="Điều hướng chính"] {
+    background: rgba(243, 241, 236, .92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(33, 30, 27, .09);
+}
+
+/* Give closing HVL wordmark generous top breathing room below sticky navbar */
+#root .final-chapters .closing-chapter {
+    padding-top: clamp(32px, 4.5vw, 68px);
+    scroll-margin-top: 48px;
+}
+
+/* Improve disabled control contrast on dark surfaces */
+#root .sword-controls button:disabled,
+#root .identity-gallery-actions button:disabled {
+    opacity: .62;
+    color: rgba(232, 228, 220, .74);
+    border-color: rgba(232, 228, 220, .30);
+}
+
+/* Cinema at chapter openings; a balanced, cohesive editorial reading rhythm between them. */
+#root .hvl-panel { --hvl-heading-size: clamp(38px, 5vw, 72px); }
+#root .chapter-scroll-title h2 { font-size: clamp(64px, 10vw, 144px); line-height: 1.12; }
+#root :is(#identity-tracks-title, .pain-track-heading h3) { font-size: clamp(30px, 3.2vw, 46px); line-height: 1.2; }
+
+/* Unified Editorial Body Typography (Cormorant Garamond, comfortable reading measure & line-height) */
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .ending-copy) {
+    display: block;
+    width: 100%;
+    max-width: 62ch;
+    margin-inline: auto;
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(20px, 1.52vw, 24px);
+    line-height: 1.78;
+    letter-spacing: .004em;
+    text-align: left;
+    text-wrap: pretty;
+}
+
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .ending-copy) > p {
+    display: flow-root;
+    margin: 0 0 1.42em;
+    font: inherit;
+    color: #e6e0d8;
+    text-align: left;
+}
+
+#root .final-chapters :is(.ending-copy, .visual-film, .making-afterword, .collaboration-stories details) p {
+    color: var(--ending-ink);
+}
+
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .ending-copy) > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Lead opening paragraph subtlety */
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .freedom-essay > .ending-copy, .making-layout > .ending-copy, .visual-chapter > .ending-copy, .collaborations-chapter > .ending-copy, .closing-chapter > .ending-copy) > p:first-of-type {
+    font-size: clamp(21px, 1.62vw, 25px);
+    line-height: 1.74;
+}
+
+/* Opening Manifesto: monumental single-statement display with crimson accents */
+#root .intro-manifesto {
+    min-height: 86svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(72px, 10vh, 130px) clamp(56px, 7.5vw, 136px);
+}
+#root .intro-manifesto .intro-text {
+    position: relative;
+    width: 100%;
+    max-width: clamp(720px, 68vw, 1020px);
+    margin-inline: auto;
+    padding-block: 0;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    text-align: center;
+    text-wrap: balance;
+}
+#root .intro-manifesto .intro-text::before,
+#root .intro-manifesto .intro-text::after {
+    content: '';
+    display: block;
+    width: clamp(360px, 56vw, 820px);
+    max-width: 100%;
+    height: 1px;
+    margin-inline: auto;
+    background: linear-gradient(90deg, transparent, rgba(224, 27, 40, 0.82), transparent);
+}
+#root .intro-manifesto .intro-text::before {
+    margin-bottom: clamp(28px, 3.8vh, 46px);
+}
+#root .intro-manifesto .intro-text::after {
+    margin-top: clamp(28px, 3.8vh, 46px);
+}
+#root .intro-manifesto .intro-text > p,
+#root .intro-manifesto .intro-text > p:first-child,
+#root .intro-manifesto .intro-text > p:last-child {
+    display: block;
+    margin: 0;
+    color: #f6f3ee;
+    font-size: clamp(34px, 4.3vw, 64px);
+    line-height: 1.28;
+    text-align: center;
+    text-shadow: none;
+}
+#root .intro-manifesto .intro-accent {
+    color: #e51d2a;
+}
+
+/* Evolution Timeline Cards: unified single-direction (left) alignment */
+#root #evolution .timeline-card,
+#root #evolution .timeline-card.left,
+#root #evolution .timeline-card.right {
+    text-align: left;
+}
+
+#root #evolution .timeline-card p,
+#root #evolution .timeline-card.left p,
+#root #evolution .timeline-card.right p {
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(19px, 1.38vw, 22px);
+    line-height: 1.68;
+    color: #dcd6ce;
+    max-width: 34ch;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* Harmonized Centered Section Headings for Feature Essays */
+.ending-section { padding-block: clamp(80px, 8vw, 128px); }
+.hvl-panel :is(.pain-editorial-title, .chaos-editorial-heading) {
+    text-align: center;
+    margin-bottom: clamp(32px, 4vw, 48px);
+}
+.hvl-panel :is(.pain-editorial-title h2, .chaos-editorial-lead),
+.final-chapters .freedom-essay > h2 {
+    max-width: 20ch;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.14;
+    letter-spacing: -.015em;
+    text-wrap: balance;
+}
+.final-chapters .freedom-essay > h2 {
+    margin-bottom: clamp(40px, 5vw, 60px);
+}
+.hvl-panel :is(.pain-editorial-body, .chaos-editorial-content) {
+    padding-block: clamp(16px, 2.5vw, 32px) 0;
+}
+
+/* Calligraphic Drop-Cap ONLY on the FIRST paragraph of main editorial essays (zero letter overlap!) */
+#root :is(
+    .pain-editorial-text,
+    .chaos-editorial-copy,
+    .freedom-essay > .ending-copy,
+    .making-layout > .ending-copy,
+    .visual-chapter > .ending-copy,
+    .collaborations-chapter > .ending-copy,
+    .closing-chapter > .ending-copy
+) > p:first-of-type::first-letter,
+#root p.archive-intro.ending-copy::first-letter {
+    float: left;
+    padding: .04em .14em 0 0;
+    margin: .02em .04em -.06em 0;
+    color: var(--red-text);
+    font: 500 3.25em / .82 'HVL Cormorant', Georgia, serif;
+    font-style: normal;
+    text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+    #root :is(
+        .pain-editorial-text,
+        .chaos-editorial-copy,
+        .freedom-essay > .ending-copy,
+        .making-layout > .ending-copy,
+        .visual-chapter > .ending-copy,
+        .collaborations-chapter > .ending-copy,
+        .closing-chapter > .ending-copy
+    ) > p:first-of-type::first-letter {
+        font-size: 3.05em;
+        padding-right: .14em;
+        margin-right: .02em;
+    }
+}
+
+/* =========================================================================
+   BOLD MONOLITHIC "HVL" WORDMARKS (Hero Cover, Masthead, Closing, Footer)
+   ========================================================================= */
+#root .hero #hero-title {
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(132px, 26vw, 390px);
+    line-height: .84;
+    letter-spacing: -.03em;
+    color: var(--red-text);
+    -webkit-text-stroke: .018em currentColor;
+    paint-order: stroke fill;
+    transform: scaleY(1.06);
+    text-shadow:
+        0 5px 0 #580610,
+        0 18px 54px rgba(0, 0, 0, .86);
+}
+
+#root .closing-wordmark-wrap {
+    width: min(100%, 740px);
+    margin: 0 auto clamp(28px, 3.6vw, 46px);
+}
+
+#root .closing-wordmark-svg {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1120 / 520;
+    display: block;
+}
+
+#root .closing-wordmark-art {
+    filter: grayscale(1) contrast(1.22) brightness(0.92);
+}
+
+#root .final-chapters .closing-chapter > h2 {
+    max-width: 24ch;
+    margin: 0 auto clamp(34px, 4.2vw, 56px);
+    line-height: 1.06;
+}
+
+#root .final-chapters .closing-wordmark {
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(148px, 27vw, 400px);
+    line-height: .84;
+    letter-spacing: -.03em;
+    color: #b31324;
+    -webkit-text-stroke: .016em currentColor;
+    paint-order: stroke fill;
+    transform: scaleY(1.05);
+    text-shadow:
+        0 5px 0 rgba(33, 30, 27, .14),
+        0 20px 44px rgba(163, 15, 32, .15);
+}
+
+#root nav .logo {
+    font-family: 'HVL Anton', sans-serif;
+    font-size: 28px;
+    letter-spacing: .04em;
+    -webkit-text-stroke: .012em currentColor;
+}
+
+#root .magazine-footer > span {
+    font-family: 'HVL Anton', sans-serif;
+    font-size: 30px;
+    letter-spacing: .03em;
+}
+
+/* =========================================================================
+   QUOTES: Original 'Viaoda Libre' Display Serif, Large Red Text,
+   Crisp White Quotation Marks (“ ”)
+   ========================================================================= */
+#root .hvl-panel .pain-quote,
+#root .final-chapters .freedom-pullquote {
+    max-width: 1060px;
+    margin: clamp(64px, 8vw, 112px) auto;
+    padding: clamp(36px, 5vw, 68px) clamp(16px, 4vw, 48px);
+    text-align: center;
+}
+
+#root .hvl-panel .pain-quote-label {
+    display: block;
+    margin: 0 0 1.2em;
+    color: #b8b0a7;
+    font-size: .75rem;
+    letter-spacing: .16em;
+}
+
+#root .hvl-panel .pain-quote-mark,
+#root .final-chapters .ending-quote-mark {
+    margin: 0 auto 12px;
+    color: #ffffff;
+    font: 400 clamp(72px, 8vw, 114px) / .62 'Viaoda Libre', 'Libre Bodoni', serif;
+    user-select: none;
+}
+
+#root .hvl-panel .pain-quote-mark.is-closing,
+#root .final-chapters .ending-quote-mark.is-closing {
+    margin: 18px auto 0;
+}
+
+/* Subtle warm-ink elevation so pure white quote marks remain crisp on Chapter 3 warm paper */
+#root .final-chapters .ending-quote-mark {
+    color: #ffffff;
+    text-shadow: 0 2px 12px rgba(33, 30, 27, .34), 0 1px 3px rgba(33, 30, 27, .42);
+}
+
+#root .hvl-panel .pain-quote blockquote,
+#root .final-chapters .freedom-pullquote blockquote {
+    max-width: 28ch;
+    margin: 0 auto;
+    padding: .04em .1em;
+    font-family: 'Viaoda Libre', serif;
+    font-weight: 400;
+    font-size: clamp(32px, 4vw, 56px);
+    line-height: 1.32;
+    letter-spacing: -.005em;
+    color: var(--red-text);
+    text-align: center;
+    text-wrap: balance;
+}
+
+#root .final-chapters .freedom-pullquote blockquote {
+    color: #b31324;
+}
+
+/* Prevent line-reveal word spans from clipping tall Pinyon Script swashes & Vietnamese accents */
+#root :is(.pain-quote, .freedom-pullquote) blockquote .line-reveal-word {
+    overflow: visible;
+    padding: .08em .05em;
+    vertical-align: baseline;
+}
+
+#root .hvl-panel .pain-quote-author {
+    justify-content: center;
+    gap: 16px 32px;
+    flex-wrap: wrap;
+    max-width: 64ch;
+    margin: 28px auto 0;
+    padding-top: 0;
+    color: #c2bab0;
+    font-size: .75rem;
+    letter-spacing: .14em;
+}
+
+#root .final-chapters .freedom-pullquote figcaption {
+    margin-top: 22px;
+    color: var(--ending-muted);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+/* Supporting Editorial Sections & Grids */
+.identity-player-label { margin-top: 40px; }
+.identity-track-player { padding-block: 24px 64px; }
+.final-chapters .ending-section > h2 { max-width: 22ch; }
+.final-chapters .ending-credits > h2 { font-size: clamp(34px, 4vw, 56px); }
+.final-chapters .ending-link { text-decoration-thickness: 1px; text-underline-offset: 5px; }
+
+.visual-film p,
+.making-afterword p,
+.collaboration-stories details > p {
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(19px, 1.4vw, 22px);
+    line-height: 1.72;
+}
+
+#root .closing-line {
+    font-family: 'HVL Cormorant', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(24px, 2.2vw, 32px);
+    line-height: 1.5;
+    text-align: center;
+}
+
+#root .collaborations-chapter {
+    padding-bottom: clamp(36px, 4.5vw, 64px);
+}
+
+#root .track-archive {
+    padding-top: clamp(16px, 2.2vw, 32px);
+}
+
+#root .archive-intro.ending-copy {
+    display: flow-root;
+    margin: 0;
+    max-width: 58ch;
+    color: var(--ending-ink);
+}
+
+.archive-heading { align-items: end; margin-bottom: 18px; }
+.archive-heading h2 { max-width: 18ch; }
+.archive-workspace { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(40px, 6vw, 96px); align-items: start; margin-top: 56px; }
+.archive-album-art { position: sticky; top: 112px; margin: 0; }
+.archive-album-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #101414; }
+.archive-album-art figcaption { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; margin-top: 20px; font: 400 30px / 1.2 'HVL Anton', sans-serif; }
+.archive-album-art figcaption span { font: 400 12px / 1.6 'Be Vietnam Pro', sans-serif; color: #665c53; }
+.archive-catalogue { min-width: 0; }
+.archive-catalogue .archive-toolbar { align-items: start; gap: 20px; }
+.archive-catalogue .archive-toolbar > p { padding-top: 34px; }
+.archive-catalogue .archive-track-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+.archive-catalogue .archive-track-list a { min-height: 82px; padding: 16px 8px; gap: 12px; transition: background-color .18s ease, color .18s ease; }
+.archive-catalogue .archive-track-list a:hover { background: #a30f2009; }
+.archive-catalogue .archive-track-number { width: 25px; font-size: 22px; }
+.magazine-footer { margin: 0; padding: 32px var(--article-gutter) 48px; }
+nav[aria-label] :is(a, summary) { animation: none !important; }
+.magazine-masthead { display: flex; align-items: center; gap: 22px; }
+.magazine-masthead > span { font-size: 11px; line-height: 1.6; letter-spacing: .1em; color: inherit; }
+#root [data-mood='light'] .magazine-masthead { color: #211e1b; }
+
+@media (min-width: 1100px) {
+    .visual-chapter, .collaborations-chapter { display: grid; grid-template-columns: .85fr 1.15fr; column-gap: clamp(64px, 8vw, 128px); }
+    .final-chapters :is(.visual-chapter, .collaborations-chapter) > h2 { margin: 0; max-width: 12ch; text-align: left; }
+    .visual-chapter > .ending-copy,
+    .collaborations-chapter > .ending-copy { display: block; max-width: 60ch; margin: 0; }
+    .visual-archive, .visual-film, .collaboration-layout { grid-column: 1 / -1; }
+    .visual-archive { margin-top: 64px; }
+    .visual-archive-stage { aspect-ratio: 16 / 10; }
+    .visual-archive-index { gap: 24px; }
+}
+
+@media (max-width: 899px) {
+    .archive-workspace { grid-template-columns: 1fr; gap: 40px; }
+    .archive-album-art { position: static; width: min(100%, 480px); margin-inline: auto; }
+    .archive-catalogue .archive-toolbar { align-items: stretch; }
+}
+
+@media (max-width: 600px) {
+    .magazine-masthead { gap: 10px; }
+    .magazine-masthead > span { font-size: 11px; letter-spacing: .03em; }
+    .magazine-masthead > span > span { display: none; }
+    #root .chapter-scroll-title h2 { font-size: clamp(52px, 16vw, 82px); }
+    .archive-catalogue .archive-track-list { grid-template-columns: 1fr; }
+    .archive-catalogue .archive-toolbar > p { padding: 0; }
+    .archive-album-art figcaption { font-size: 26px; }
+    .magazine-footer { flex-wrap: wrap; }
+}
+
+/* =========================================================================
+   UI STYLING CRAFT & ACCESSIBILITY POLISH (preserves 100% original design)
+   ========================================================================= */
+
+/* 1. High-contrast :focus-visible across Dark & Warm-Paper Light sections */
+#root :is(a, button, summary, input, [tabindex="0"]):focus-visible {
+    outline: 2px solid #f3efe8;
+    outline-offset: 3px;
+}
+
+#root [data-mood='light'] :is(a, button, summary, input, [tabindex="0"]):focus-visible,
+#root .final-chapters :is(a, button, summary, input, [tabindex="0"]):focus-visible,
+#root .magazine-footer a:focus-visible {
+    outline: 2px solid #a30f20;
+    outline-offset: 3px;
+}
+
+/* 2. Ergonomic >=44px touch targets & crisp hover feedback on video/nav controls */
+#root .pain-track-media .pain-track-sound,
+#root .pain-track-controls button,
+#root .freedom-cover-next {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .18s ease;
+}
+
+#root .pain-track-controls button {
+    padding: 10px 14px;
+}
+
+#root .freedom-cover-next {
+    padding: 10px 4px;
+}
+
+#root .pain-track-grid video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 3. Tactile hover & editorial hairlines on Chapter 3 lists & accordions */
+#root .freedom-track-list > a {
+    border-top: 1px solid rgba(33, 30, 27, .12);
+    padding-inline: 8px;
+    transition: background-color .22s ease, color .22s ease;
+}
+#root .freedom-track-list > a:last-child {
+    border-bottom: 1px solid rgba(33, 30, 27, .12);
+}
+#root .freedom-track-list > a:hover {
+    background: rgba(163, 15, 32, .035);
+}
+#root .freedom-track-list > a svg {
+    transition: transform .22s cubic-bezier(.16, 1, .3, 1), color .22s ease;
+}
+#root .freedom-track-list > a:hover svg {
+    transform: translate(3px, -3px);
+    color: #9c1323;
+}
+
+#root .collaboration-stories details {
+    border-top: 1px solid rgba(33, 30, 27, .12);
+}
+#root .collaboration-stories details:last-of-type {
+    border-bottom: 1px solid rgba(33, 30, 27, .12);
+}
+#root .collaboration-stories summary {
+    transition: color .2s ease;
+}
+#root .collaboration-stories summary:hover h3 {
+    color: #9c1323;
+}
+#root .collaboration-stories details[open] summary > svg {
+    color: #9c1323;
+}
+
+/* 4. Prevent orphan word under 23 -> 30 milestone */
+#root .making-score small {
+    max-width: 24ch;
+    text-wrap: balance;
+}
+
+/* 5. Clearer neighboring CDs & tactile button press in Chapter 2 track player */
+#root .identity-cd-case {
+    opacity: .76;
+    border: 1px solid rgba(255, 255, 255, .09);
+}
+#root .identity-cd-controls button,
+#root .sword-controls button {
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .15s ease;
+}
+#root .identity-cd-controls button:active:enabled,
+#root .sword-controls button:active:enabled {
+    transform: scale(.97);
+}
+
+/* 6. Mobile vertical rhythm, hero edge blend & closing wordmark clearance */
+@media (max-width: 767px) {
+    #root .identity-editorial .identity-quote {
+        margin-bottom: 16px;
+        padding-bottom: 16px;
+    }
+    #root .identity-player-label {
+        margin-top: 20px;
+    }
+    #root .identity-track-player {
+        padding-top: 16px;
+    }
+    #root .final-chapters .closing-chapter {
+        padding-top: clamp(128px, 18vw, 176px);
+    }
+}
+
+@media (max-width: 640px) {
+    #root .hero#top .hero-image::after {
+        background:
+            linear-gradient(90deg, rgba(8, 8, 8, .72) 0%, rgba(8, 8, 8, .18) 26%, transparent 52%),
+            linear-gradient(180deg, rgba(8, 8, 8, .28) 0%, transparent 35%, rgba(8, 8, 8, .82) 100%);
+    }
+}
+
+/* =========================================================================
+   QUOTE LEFT/RIGHT FLANKING FRAME — original `khung cuối.png` crescents
+   ========================================================================= */
+#root .hvl-panel .pain-quote,
+#root .final-chapters .freedom-pullquote {
+    position: relative;
+    max-width: 1060px;
+    margin-inline: auto;
+    padding-inline: clamp(88px, 14.5vw, 196px);
+    isolation: isolate;
+}
+
+#root .hvl-panel .pain-quote > :not(.quote-side-frame),
+#root .final-chapters .freedom-pullquote > :not(.quote-side-frame) {
+    position: relative;
+    z-index: 2;
+}
+
+#root .quote-side-frame {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(70px, 11.5vw, 152px);
+    height: auto;
+    max-width: none;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+}
+
+#root .quote-side-frame.is-left {
+    left: clamp(0px, 1vw, 14px);
+}
+
+#root .quote-side-frame.is-right {
+    right: clamp(0px, 1vw, 14px);
+}
+
+/* Keep exact original obsidian colors; subtle edge halo only so dark silhouette reads on dark canvas */
+#root .quote-side-frame.is-dark {
+    filter:
+        drop-shadow(0 0 22px rgba(255, 255, 255, .18))
+        drop-shadow(0 0 6px rgba(255, 255, 255, .12));
+}
+
+#root .quote-side-frame.is-light {
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, .12));
+}
+
+@media (max-width: 640px) {
+    #root .hvl-panel .pain-quote,
+    #root .final-chapters .freedom-pullquote {
+        padding-inline: clamp(54px, 15vw, 82px);
+    }
+    #root .quote-side-frame {
+        width: clamp(42px, 11.5vw, 62px);
+    }
+    #root .quote-side-frame.is-left {
+        left: 0;
+    }
+    #root .quote-side-frame.is-right {
+        right: 0;
+    }
+}
+
+/* =========================================================================
+   CHAPTER 3 — "NGHE CÙNG CHƯƠNG" FULL-WIDTH CRIMSON CIRCULAR DISC CARDS
+   ========================================================================= */
+#root .freedom-listening {
+    max-width: 100%;
+    width: 100%;
+    margin: clamp(48px, 6vw, 88px) auto 0;
+}
+
+#root .freedom-listening .ending-section-line {
+    justify-content: center;
+    margin-bottom: clamp(32px, 4vw, 52px);
+}
+
+#root .freedom-listening .ending-section-line h3 {
+    margin: 0;
+    text-align: center;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(38px, 5vw, 72px);
+    line-height: 1.14;
+    letter-spacing: -.015em;
+    text-transform: uppercase;
+    color: var(--ending-ink);
+}
+
+#root .freedom-stem-stage {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #fff;
+}
+
+#root .freedom-stem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 2.2vw, 30px);
+    align-items: stretch;
+}
+
+#root .freedom-stem-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(28px, 2.8vw, 40px) clamp(22px, 2.4vw, 34px) clamp(24px, 2.4vw, 32px);
+    border-radius: 22px;
+    background: linear-gradient(165deg, #a61221 0%, #800b17 62%, #680711 100%);
+    border: 1px solid rgba(255, 255, 255, .14);
+    box-shadow: 0 18px 44px rgba(96, 8, 18, .22);
+    cursor: pointer;
+    transition:
+        border-color .28s ease,
+        transform .28s cubic-bezier(.16, 1, .3, 1),
+        box-shadow .28s ease,
+        filter .25s ease;
+}
+
+#root .freedom-stem-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, .3);
+    box-shadow: 0 26px 56px rgba(96, 8, 18, .32);
+}
+
+#root .freedom-stem-card.is-active {
+    background: linear-gradient(165deg, #bc1526 0%, #940d1b 58%, #750814 100%);
+    border-color: rgba(255, 255, 255, .32);
+    box-shadow: 0 26px 60px rgba(120, 10, 22, .34);
+}
+
+#root .freedom-stem-title {
+    margin: 0 0 clamp(24px, 2.6vw, 34px);
+    text-align: center;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(24px, 2.2vw, 32px);
+    line-height: 1.15;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+#root .freedom-stem-disc-wrap {
+    position: relative;
+    width: 86%;
+    max-width: 320px;
+    aspect-ratio: 1;
+    margin: 0 auto clamp(26px, 2.8vw, 36px);
+}
+
+#root .freedom-stem-disc {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #140507;
+    box-shadow:
+        0 18px 40px rgba(34, 2, 6, .52),
+        inset 0 0 0 1px rgba(255, 255, 255, .18);
+}
+
+#root .freedom-stem-disc img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: freedom-disc-spin 20s linear infinite;
+    animation-play-state: paused;
+}
+
+#root .freedom-stem-card.is-playing .freedom-stem-disc img {
+    animation-play-state: running;
+}
+
+@keyframes freedom-disc-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+#root .freedom-stem-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, .28);
+    background: rgba(16, 6, 8, .82);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .55);
+    transition: transform .18s ease, background-color .2s ease, border-color .2s ease;
+}
+
+#root .freedom-stem-play:hover {
+    transform: translate(-50%, -50%) scale(1.08);
+    background: rgba(16, 6, 8, .94);
+    border-color: #ffffff;
+}
+
+#root .freedom-stem-play svg {
+    width: 22px;
+    height: 22px;
+}
+
+#root .freedom-stem-wave {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3px;
+    height: 42px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+#root .freedom-stem-bar {
+    flex: 1 1 0;
+    min-width: 1.5px;
+    max-width: 3.5px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, .34);
+    transition: background-color .18s ease;
+}
+
+#root .freedom-stem-bar.is-lit {
+    background: #ffffff;
+}
+
+#root .freedom-stem-times {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    font: 500 12px / 1 'Be Vietnam Pro', sans-serif;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, .74);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #root .freedom-stem-disc img { animation: none; }
+}
+
+@media (max-width: 900px) {
+    #root .freedom-stem-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* =========================================================================
+   CHAPTER 3 "TỰ DO" — DUAL-IMAGE SCROLL CHOREOGRAPHY
+   (`thit lon 1.png` fades in, scales down & glides into center of `thien nhien.jpg`)
+   ========================================================================= */
+#root .freedom-chapter .chapter-scroll.is-scroll-enhanced {
+    height: 245svh;
+}
+
+#root .freedom-chapter .is-scroll-enhanced .chapter-scroll-media {
+    transform: none;
+}
+
+#root .freedom-dual-cover {
+    position: relative;
+    width: 100%;
+    height: 100svh;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    background: transparent;
+}
+
+#root .freedom-nature-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    opacity: var(--freedom-nature-opacity, 1);
+    transform: scale(calc(1.07 - var(--freedom-nature-opacity, 1) * 0.07));
+    transform-origin: center;
+    will-change: opacity, transform;
+}
+
+#root .freedom-nature-layer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        180deg,
+        rgba(243, 241, 236, .18) 0%,
+        transparent 24%,
+        transparent 74%,
+        rgba(14, 24, 12, .38) 100%
+    );
+}
+
+#root .freedom-nature-layer img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 58%;
+}
+
+#root .freedom-house-layer {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 2;
+    width: min(82vw, 920px);
+    aspect-ratio: 3 / 2;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+    opacity: var(--freedom-house-opacity, 1);
+    transform:
+        translate3d(
+            -50%,
+            calc(-50% + (-14vh + var(--freedom-house-progress, 1) * 19vh)),
+            0
+        )
+        scale(calc(1.72 - var(--freedom-house-progress, 1) * 0.70));
+    transform-origin: center center;
+    will-change: opacity, transform;
+}
+
+#root .freedom-house-layer img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 34px rgba(18, 36, 16, calc(var(--freedom-nature-opacity, 1) * 0.30)));
+}
+
+#root .freedom-dual-cover .freedom-cover-next {
+    z-index: 4;
+    opacity: var(--freedom-nature-opacity, 1);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, .55);
+}
+
+@media (max-width: 767px) {
+    #root .freedom-chapter .chapter-scroll.is-scroll-enhanced {
+        height: 205svh;
+    }
+    #root .freedom-house-layer {
+        width: min(96vw, 580px);
+        transform:
+            translate3d(
+                -50%,
+                calc(-50% + (-10vh + var(--freedom-house-progress, 1) * 15vh)),
+                0
+            )
+            scale(calc(1.52 - var(--freedom-house-progress, 1) * 0.50));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #root .freedom-nature-layer {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+    #root .freedom-house-layer {
+        opacity: 1 !important;
+        transform: translate3d(-50%, calc(-50% + 5vh), 0) scale(1.02) !important;
+    }
+}
+
+/* =========================================================================
+   MAKING HVL — GIANT STICKY SCROLL-SCRUBBED STOMP, STARS & CHROMA-KEYED CRACK
+   ========================================================================= */
+#root #making-hvl {
+    overflow: clip;
+    padding-bottom: clamp(104px, 11vw, 164px);
+}
+
+#root .making-layout {
+    grid-template-columns: minmax(480px, 1.24fr) minmax(360px, 0.92fr);
+    gap: clamp(32px, 5vw, 76px);
+}
+
+#root .making-left-col {
+    position: sticky;
+    top: clamp(60px, 6.5vh, 92px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: start;
+}
+
+#root .making-stomp-scene {
+    position: relative;
+    width: 100%;
+    max-width: 740px;
+    min-height: 680px;
+    margin: 0 auto;
+    pointer-events: none;
+    overflow: visible;
+    isolation: isolate;
+    --boot-sole-x: 61%;
+    --boot-sole-y: 82%;
+}
+
+#root .making-stomp-source {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.015;
+    pointer-events: none;
+}
+
+#root .making-stomp-canvas {
+    position: relative;
+    z-index: 3;
+    display: block;
+    width: 114%;
+    max-width: 740px;
+    height: auto;
+    margin: 0 0 0 -7%;
+    background: transparent;
+}
+
+/* Decorative grunge stars around the giant stomping character */
+#root .making-star {
+    position: absolute;
+    z-index: 1;
+    height: auto;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.9;
+}
+
+#root .making-star.is-crimson {
+    filter: brightness(0) saturate(100%) invert(14%) sepia(92%) saturate(5600%) hue-rotate(354deg) brightness(86%) contrast(112%);
+}
+
+#root .making-star.is-ink {
+    filter: brightness(0) opacity(0.84);
+}
+
+#root .making-star.is-star-1 {
+    top: 2%;
+    left: -6%;
+    width: clamp(92px, 8.8vw, 136px);
+    transform: rotate(-16deg);
+}
+
+#root .making-star.is-star-2 {
+    top: 4%;
+    right: 4%;
+    width: clamp(86px, 8vw, 124px);
+    transform: rotate(18deg);
+}
+
+#root .making-star.is-star-3 {
+    top: 44%;
+    left: -10%;
+    width: clamp(78px, 7.2vw, 114px);
+    transform: rotate(12deg);
+}
+
+#root .making-star.is-star-4 {
+    top: 38%;
+    right: -4%;
+    width: clamp(102px, 9.6vw, 148px);
+    transform: rotate(-9deg);
+}
+
+#root .making-star.is-star-5 {
+    bottom: 12%;
+    left: -2%;
+    width: clamp(76px, 7vw, 108px);
+    transform: rotate(-22deg);
+}
+
+/* Crack origin (~14%, 10% of crack video) locked directly beneath the flat stomping boot sole */
+#root .making-crack-canvas {
+    position: absolute;
+    z-index: 2;
+    left: calc(var(--boot-sole-x) - 10%);
+    top: calc(var(--boot-sole-y) - 6%);
+    width: 96%;
+    max-width: 580px;
+    height: auto;
+    opacity: 0;
+    transform-origin: 14% 10%;
+    transform: scale(.78);
+    transition: opacity .22s ease, transform .62s cubic-bezier(.16, 1, .3, 1);
+    pointer-events: none;
+}
+
+#root .making-stomp-scene.is-cracked .making-crack-canvas {
+    opacity: 1;
+    transform: scale(1.22);
+}
+
+@media (max-width: 1000px) {
+    #root #making-hvl {
+    overflow: clip;
+    padding-bottom: clamp(104px, 11vw, 164px);
+}
+
+#root .making-layout {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+    #root .making-left-col {
+        position: static;
+        top: auto;
+    }
+    #root .making-stomp-scene {
+        min-height: 440px;
+        max-width: 480px;
+    }
+    #root .making-stomp-canvas {
+        width: 104%;
+        margin: 0 auto 0 -2%;
+    }
+    #root .making-crack-canvas {
+        width: 86%;
+    }
+    #root .making-stomp-scene.is-cracked .making-crack-canvas {
+        transform: scale(1.12);
+    }
+}
+
+/* =========================================================================
+   CHAPTER 1 — "NHỮNG VẾT XƯỚC CỦA TÌNH YÊU" FULL-BLEED CRIMSON MOSAIC
+   (Frameless editorial text matching web body font/size + scroll black→red→black fade)
+   ========================================================================= */
+#root .pain-editorial {
+    padding-top: 0;
+}
+
+#root .pain-mosaic-spread {
+    position: relative;
+    width: 100%;
+    padding: clamp(88px, 9vw, 140px) clamp(24px, 6.4vw, 98px);
+    background-color: color-mix(in srgb, #8e0a15 calc(var(--pain-crimson, 1) * 100%), #080808);
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Velvet top & bottom edge feather so black ↔ crimson transitions have zero hard seam */
+#root .pain-mosaic-spread::before,
+#root .pain-mosaic-spread::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: clamp(72px, 8vw, 130px);
+    pointer-events: none;
+    z-index: 1;
+}
+
+#root .pain-mosaic-spread::before {
+    top: 0;
+    background: linear-gradient(180deg, #080808 0%, transparent 100%);
+}
+
+#root .pain-mosaic-spread::after {
+    bottom: 0;
+    background: linear-gradient(0deg, #080808 0%, transparent 100%);
+}
+
+#root .pain-mosaic-inner {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+#root .pain-mosaic-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 28px);
+}
+
+#root .pain-mosaic-tile {
+    position: relative;
+    min-width: 0;
+}
+
+/* Monumental Off-White Title spanning Col 1-2 of Row 1 */
+#root .pain-mosaic-tile.is-title {
+    grid-column: 1 / 3;
+    display: flex;
+    align-items: flex-end;
+    padding: clamp(16px, 2vw, 28px) clamp(8px, 1.2vw, 18px) clamp(14px, 1.8vw, 24px) 0;
+}
+
+#root .pain-mosaic-tile.is-title h2 {
+    margin: 0;
+    text-align: left;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(48px, 6.4vw, 96px);
+    line-height: 1.18;
+    letter-spacing: .018em;
+    color: #f4eee4;
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+
+/* Square MCK Portrait Tiles */
+#root .pain-mosaic-tile.is-photo {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #1a090a;
+    box-shadow: 0 18px 40px rgba(24, 2, 4, .38);
+}
+
+#root .pain-mosaic-tile.is-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: contrast(1.08) saturate(1.04);
+    transition: transform .55s cubic-bezier(.16, 1, .3, 1);
+}
+
+#root .pain-mosaic-tile.is-photo:hover img {
+    transform: scale(1.04);
+}
+
+#root .pain-mosaic-tile.is-slice-1 img { object-position: 34% 82%; }
+#root .pain-mosaic-tile.is-slice-2 img { object-position: 50% 24%; }
+#root .pain-mosaic-tile.is-slice-3 img { object-position: 50% 24%; }
+#root .pain-mosaic-tile.is-slice-4 img { object-position: 50% 35%; }
+
+/* Frameless Editorial Copy cells — exact same Cormorant font & size as the rest of the web */
+#root .pain-mosaic-tile.is-copy {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(12px, 1.8vw, 28px);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+#root .pain-mosaic-tile.is-copy p {
+    margin: 0;
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(23px, 1.9vw, 29px);
+    line-height: 1.62;
+    letter-spacing: .004em;
+    color: #f6f0e7;
+    text-align: left;
+    text-wrap: pretty;
+}
+
+/* 7 custom grunge white stars scattered organically across the crimson mosaic */
+#root .pain-mosaic-star {
+    position: absolute;
+    z-index: 4;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(0 8px 18px rgba(42, 2, 6, .46));
+}
+
+#root .pain-mosaic-star.is-title-accent {
+    top: -1.5%;
+    left: 26%;
+    width: clamp(92px, 9.5vw, 142px);
+    height: auto;
+    transform: rotate(-18deg);
+    opacity: .9;
+}
+
+#root .pain-mosaic-star.is-top-mid {
+    top: -2.5%;
+    left: 55%;
+    width: clamp(138px, 14.5vw, 215px);
+    height: auto;
+    transform: rotate(-10deg);
+}
+
+#root .pain-mosaic-star.is-top-right {
+    top: -4.5%;
+    right: -2.5%;
+    width: clamp(148px, 15.5vw, 232px);
+    height: auto;
+    transform: rotate(9deg);
+}
+
+#root .pain-mosaic-star.is-mid-left {
+    top: 33%;
+    left: -2.8%;
+    width: clamp(114px, 12vw, 174px);
+    height: auto;
+    transform: rotate(-14deg);
+}
+
+#root .pain-mosaic-star.is-mid-right {
+    top: 29.5%;
+    right: 17.5%;
+    width: clamp(156px, 16.5vw, 246px);
+    height: auto;
+    transform: rotate(-5deg);
+}
+
+#root .pain-mosaic-star.is-bot-left {
+    bottom: 22%;
+    left: 26%;
+    width: clamp(128px, 13.5vw, 198px);
+    height: auto;
+    transform: rotate(11deg);
+}
+
+#root .pain-mosaic-star.is-bot-center {
+    bottom: -3.5%;
+    left: 56%;
+    width: clamp(134px, 14vw, 206px);
+    height: auto;
+    transform: rotate(-12deg);
+}
+
+@media (max-width: 960px) {
+    #root .pain-mosaic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    #root .pain-mosaic-tile.is-title {
+        grid-column: 1 / -1;
+    }
+    #root .pain-mosaic-tile.is-copy {
+        aspect-ratio: auto;
+        min-height: 220px;
+        gap: 16px;
+    }
+    #root .pain-mosaic-star.is-mid-right,
+    #root .pain-mosaic-star.is-bot-left {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    #root .pain-mosaic-grid {
+        grid-template-columns: 1fr;
+    }
+    #root .pain-mosaic-tile.is-photo {
+        aspect-ratio: 4 / 3;
+    }
+    #root .pain-mosaic-star {
+        display: none;
+    }
+}
+
+/* =========================================================================
+   CHAPTER 1 QUOTE — LARGE TRANSPARENT "KHUNG KẼM" WIRE FRAMES + ORIGINAL QUOTE
+   ========================================================================= */
+#root .hvl-panel .pain-quote.is-wire-quote {
+    position: relative;
+    width: 100vw;
+    max-width: none;
+    margin: clamp(56px, 7vw, 104px) 0 clamp(36px, 4.5vw, 64px);
+    margin-left: calc(50% - 50vw);
+    min-height: clamp(380px, 54vh, 580px);
+    padding: clamp(72px, 8.5vw, 124px) clamp(28px, 14vw, 220px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+#root .hvl-panel .pain-quote.is-wire-quote .wire-quote-frame {
+    position: absolute;
+    top: 50%;
+    height: 118%;
+    width: auto;
+    max-width: 34vw;
+    object-fit: contain;
+    opacity: .96;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, .14));
+}
+
+#root .hvl-panel .pain-quote.is-wire-quote .wire-quote-frame.is-left {
+    left: -1%;
+    transform: translateY(-50%) rotate(180deg);
+}
+
+#root .hvl-panel .pain-quote.is-wire-quote .wire-quote-frame.is-right {
+    right: -1%;
+    transform: translateY(-50%);
+}
+
+@media (min-width: 992px) {
+    /* Lift #evolution timeline cards upward so all 4 stages sit cleanly beside the sword (HVL never sinks below) */
+    #root #evolution .timeline-item {
+        align-self: start;
+    }
+    #root #evolution .timeline-card {
+        padding: 10px 0;
+    }
+    #root #evolution .timeline-item:nth-child(2) {
+        transform: translateY(-16px);
+    }
+    #root #evolution .timeline-item:nth-child(3) {
+        transform: translateY(-58px);
+    }
+    #root #evolution .timeline-item:nth-child(4) {
+        transform: translateY(-78px);
+    }
+    #root #evolution .timeline-item:nth-child(5) {
+        transform: translateY(-122px);
+    }
+}
+
+@media (max-width: 640px) {
+    #root .hvl-panel .pain-quote.is-wire-quote {
+        min-height: 300px;
+        padding: 56px 24px;
+    }
+    #root .hvl-panel .pain-quote.is-wire-quote .wire-quote-frame {
+        height: 108%;
+        max-width: 36vw;
+        opacity: .68;
+    }
+}
+
+/* =========================================================================
+   CONFLICT CHAPTER ("SỰ XUNG ĐỘT") — ARROW PRELUDE + CRIMSON BOX OVER HERO
+   ========================================================================= */
+#root .conflict-arrow-prelude {
+    position: relative;
+    width: 100%;
+    background: #080707;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: clamp(12px, 2.5vw, 40px) clamp(20px, 6vw, 96px) 0;
+    overflow: hidden;
+}
+
+#root .conflict-arrow-prelude .conflict-hero-arrow {
+    position: relative;
+    display: block;
+    width: clamp(340px, 46vw, 680px);
+    max-width: 92vw;
+    height: auto;
+    transform: scaleX(-1);
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.96;
+    filter: drop-shadow(0 18px 42px rgba(130, 8, 12, 0.34));
+}
+
+#root .hero.conflict-hero {
+    position: relative;
+    height: auto;
+    min-height: clamp(760px, 102vh, 1060px);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: clamp(68px, 7vw, 112px) clamp(24px, 5.5vw, 84px);
+    overflow: hidden;
+    background: #0b0607;
+}
+
+#root .hero.conflict-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(10, 6, 7, 0.04) 0%, rgba(10, 6, 7, 0.14) 56%, rgba(92, 6, 10, 0.52) 84%, rgba(104, 6, 11, 0.86) 100%),
+        linear-gradient(180deg, rgba(10, 6, 7, 0.28) 0%, rgba(10, 6, 7, 0) 18%, rgba(10, 6, 7, 0) 82%, rgba(10, 6, 7, 0.45) 100%);
+}
+
+#root .hero.conflict-hero .hero-image img {
+    object-fit: cover;
+    object-position: 18% center;
+}
+
+#root .conflict-hero-box {
+    position: relative;
+    z-index: 3;
+    width: min(100%, clamp(410px, 43vw, 580px));
+    background: #7c080c;
+    padding: clamp(18px, 2vw, 28px);
+    box-shadow:
+        0 32px 72px rgba(0, 0, 0, 0.62),
+        0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+#root .conflict-box-paper {
+    background: #faf7f2;
+    padding: clamp(26px, 2.8vw, 40px) clamp(24px, 2.8vw, 40px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(16px, 1.8vw, 24px);
+}
+
+#root .conflict-box-paper p {
+    margin: 0;
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(18px, 1.25vw, 20.5px);
+    line-height: 1.62;
+    letter-spacing: 0.004em;
+    color: #171313;
+    text-align: center;
+    text-wrap: pretty;
+}
+
+#root .conflict-box-rule {
+    width: 78%;
+    height: 1px;
+    border: 0;
+    margin: 0;
+    background: rgba(23, 19, 19, 0.42);
+    opacity: 1;
+}
+
+#root .conflict-box-banner {
+    padding: clamp(22px, 2.4vw, 32px) clamp(10px, 1.4vw, 18px) clamp(8px, 1vw, 14px);
+    text-align: center;
+}
+
+#root .conflict-box-title {
+    margin: 0;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(42px, 4.4vw, 68px);
+    line-height: 1.04;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #faf7f2;
+}
+
+#root .conflict-copy.chaos-editorial {
+    padding-top: clamp(48px, 6vw, 96px) !important;
+    padding-bottom: clamp(28px, 4vw, 64px) !important;
+}
+
+#root #conflict .identity-tracks {
+    margin-top: 0;
+    padding-top: clamp(12px, 2vw, 28px);
+}
+
+@media (max-width: 960px) {
+    #root .conflict-arrow-prelude {
+        justify-content: center;
+        padding: 20px 16px 0;
+    }
+    #root .conflict-arrow-prelude .conflict-hero-arrow {
+        width: clamp(260px, 76vw, 440px);
+    }
+    #root .hero.conflict-hero {
+        min-height: auto;
+        justify-content: center;
+        padding: clamp(48px, 8vw, 72px) 18px;
+    }
+    #root .conflict-hero-box {
+        width: min(100%, 540px);
+    }
+}
+
+/* =========================================================================
+   FREEDOM -> CD ARCHIVE — DUAL VERTICAL N0L4B3L MARGIN RAILS (LEFT & RIGHT)
+   ========================================================================= */
+#root .nolabel-rail-zone {
+    position: relative;
+}
+
+/* Keep the full-bleed Chapter 3 nature cover above the rails */
+#root .nolabel-rail-zone .freedom-chapter .chapter-scroll {
+    position: relative;
+    z-index: 8;
+}
+
+#root .nolabel-rail {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: clamp(20px, 2.2vw, 32px);
+    z-index: 5;
+    pointer-events: none;
+    user-select: none;
+    background-image: var(--nolabel-rail-img);
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: 100% auto;
+    opacity: 0.82;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.24));
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 120px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 120px), transparent 100%);
+}
+
+#root .nolabel-rail.is-left {
+    left: clamp(8px, 1.1vw, 18px);
+}
+
+#root .nolabel-rail.is-right {
+    right: clamp(8px, 1.1vw, 18px);
+    transform: scaleX(-1);
+}
+
+/* Silver-white N0L4B3L margin rails across dark sections (Hero -> Tuyển tập ca khúc) */
+#root .nolabel-rail-zone.is-dark-rails .nolabel-rail {
+    z-index: 9;
+    opacity: 0.74;
+    filter: invert(1) brightness(0.94) drop-shadow(0 0 4px rgba(0, 0, 0, 0.45));
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 40px, #000 calc(100% - 90px), transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 40px, #000 calc(100% - 90px), transparent 100%);
+}
+
+@media (max-width: 767px) {
+    #root .nolabel-rail {
+        display: none;
+    }
+}
+
+/* =========================================================================
+   HERO POSTER (#top) — AKIRA / SWISS BRUTALIST CRIMSON MONOLITH COVER
+   ========================================================================= */
+#root .hero.hero-poster {
+    position: relative;
+    min-height: 100svh;
+    height: 100svh;
+    max-height: 1040px;
+    background:
+        radial-gradient(65% 65% at 22% 28%, rgba(214, 24, 34, 0.85) 0%, transparent 65%),
+        radial-gradient(70% 70% at 78% 72%, rgba(138, 8, 16, 0.9) 0%, transparent 70%),
+        #220307;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(28px, 4.6vh, 52px) clamp(24px, 5vw, 84px) clamp(22px, 3.6vh, 40px);
+    overflow: hidden;
+}
+
+#root .hero-red-flow {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Smooth velvet bottom fade melting the flowing dark-red hero into #intro's #080808 black */
+#root .hero.hero-poster::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: clamp(130px, 19vh, 220px);
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        180deg,
+        rgba(8, 8, 8, 0) 0%,
+        rgba(8, 8, 8, 0.34) 42%,
+        rgba(8, 8, 8, 0.78) 76%,
+        #080808 100%
+    );
+}
+
+#root .hero-poster-frame {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1120px;
+    height: auto;
+    margin: 0 auto clamp(28px, 5vh, 58px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(18px, 2.6vh, 32px);
+}
+
+#root .hero-poster-stage {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#root .hero-poster-svg {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1120 / 520;
+    max-height: 570px;
+    display: block;
+    overflow: visible;
+}
+
+#root .hero-poster-art {
+    filter: contrast(1.10) saturate(1.06);
+}
+
+#root .hero-poster-footer {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(24px, 4vw, 64px);
+    width: 100%;
+}
+
+#root .hero-poster-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+#root .hero-poster-headline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.16em;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(30px, 4.4vw, 66px);
+    line-height: 0.92;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+}
+
+#root .hero-poster-headline .is-white {
+    color: #f0f1f3;
+}
+
+#root .hero-poster-headline .is-black {
+    color: #0b090a;
+}
+
+#root .hero-poster-subrow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(16px, 3vw, 48px);
+    margin-top: clamp(6px, 0.9vh, 12px);
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(13px, 1.45vw, 22px);
+    line-height: 1.05;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+    color: #f0f1f3;
+}
+
+#root .hero-poster-stamp {
+    flex: 0 0 auto;
+    width: clamp(78px, 7.6vw, 114px);
+    height: clamp(78px, 7.6vw, 114px);
+    display: block;
+    text-decoration: none;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#root .hero-poster-stamp:hover {
+    transform: scale(1.07);
+}
+
+#root .hero-poster-stamp svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#root .hero-poster-stamp .hero-stamp-ring {
+    font-family: 'HVL Anton', sans-serif;
+    font-size: 10.6px;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    transform-origin: 60px 60px;
+    animation: hero-stamp-spin 22s linear infinite;
+}
+
+@keyframes hero-stamp-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 767px) {
+    #root .hero.hero-poster {
+        height: auto;
+        min-height: 100svh;
+        padding: 72px 16px 24px;
+    }
+    #root .hero-poster-stage {
+        min-height: 54svh;
+    }
+    #root .hero-poster-footer {
+        align-items: center;
+    }
+    #root .hero-poster-stamp {
+        width: 74px;
+        height: 74px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #root .hero-poster-stamp .hero-stamp-ring {
+        animation: none;
+    }
+}

@@ -1,0 +1,2497 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HVL — Chuyên đề MCK</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&family=Libre+Bodoni:wght@400;500;600;700&family=Viaoda+Libre&display=swap" rel="stylesheet">
+
+<style>
+
+/* =================================
+   GLOBAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #b31324;
+    --red-text: #e52c38;
+    --black: #080808;
+    --white: #e9e5df;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    overflow-x: hidden;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    mix-blend-mode: difference;
+}
+
+nav .logo {
+    font-family: 'Libre Bodoni', serif;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* =================================
+   MAIN HERO
+================================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    transform: scale(1.05);
+    animation: heroZoom 12s ease forwards;
+}
+
+@keyframes heroZoom {
+    to { transform: scale(1); }
+}
+
+.hero-content {
+    position: relative;
+    width: 90%;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-small {
+    font-size: 10px;
+    letter-spacing: 8px;
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(100px, 23vw, 340px);
+    font-weight: 400;
+    line-height: .85;
+    color: var(--red-text);
+    letter-spacing: -8px;
+}
+
+.hero-sub {
+    margin-top: 40px;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.scroll {
+    color: inherit;
+    text-decoration: none;
+    position: absolute;
+    bottom: 35px;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+/* =================================
+   INTRO
+================================= */
+
+.intro {
+    padding: 150px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 10%;
+    align-items: center;
+}
+
+.section-number {
+    color: var(--red-text);
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.intro h2 {
+    font-family: 'Libre Bodoni', serif;
+    font-size: clamp(40px, 6vw, 85px);
+    font-weight: 400;
+    line-height: .95;
+    margin-top: 25px;
+}
+
+.intro-text {
+    font-size: 14px;
+    line-height: 2;
+    color: #aaa;
+    max-width: 500px;
+}
+
+.intro-text strong {
+    color: white;
+    font-weight: 500;
+}
+
+/* =================================
+   HVL ARTWORK SLIDER
+================================= */
+
+.artwork-section {
+    padding: 120px 5%;
+    overflow: hidden;
+}
+
+.artwork-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.artwork-header h2 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(45px, 8vw, 100px);
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+.slider-counter {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.counter-line {
+    width: 45px;
+    height: 1px;
+    background: var(--red);
+}
+
+.slider-wrapper {
+    overflow: hidden;
+}
+
+.artwork-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    cursor: grab;
+}
+
+.artwork-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.artwork-slider:active {
+    cursor: grabbing;
+}
+
+.artwork-slide {
+    flex: 0 0 82%;
+    height: 70vh;
+    position: relative;
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+
+.artwork-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s ease;
+}
+
+.artwork-slide:hover img {
+    transform: scale(1.04);
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: white;
+    text-shadow: 0 1px 5px black;
+}
+
+.slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 40px;
+}
+
+.slider-progress {
+    width: 100%;
+    height: 1px;
+    background: #444;
+}
+
+#sliderProgress {
+    width: 20%;
+    height: 100%;
+    background: var(--red);
+    transition: width .4s ease;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.slider-buttons button {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #555;
+    background: transparent;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.slider-buttons button:hover {
+    background: var(--red);
+    border-color: var(--red);
+}
+
+/* =================================
+   EVOLUTION TIMELINE
+================================= */
+
+.evolution-section {
+    position: relative;
+    background: #090909;
+    color: #f1eee8;
+    padding: 120px 7%;
+    overflow: hidden;
+}
+
+.evolution-heading {
+    text-align: center;
+    margin-bottom: 120px;
+}
+
+.evolution-heading > span,
+.stage-number,
+.stage-tag,
+.evolution-footer {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.evolution-heading h2 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(60px, 10vw, 130px);
+    line-height: .9;
+    font-weight: 400;
+    margin: 25px 0;
+}
+
+.evolution-heading p {
+    color: #999;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.sword-model {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    z-index: 1;
+    pointer-events: auto;
+}
+
+.sword-model model-viewer {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    --poster-color: transparent;
+}
+
+.timeline-item {
+    position: relative;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+.timeline-card {
+    position: relative;
+    width: calc(50% - 120px);
+    padding: 30px;
+    border-top: 1px solid #444;
+    background: rgba(9,9,9,.82);
+    transition: .4s ease;
+}
+
+.timeline-card.left {
+    margin-right: auto;
+    text-align: right;
+}
+
+.timeline-card.right {
+    margin-left: auto;
+    text-align: left;
+}
+
+.timeline-card:hover {
+    border-color: var(--red);
+    transform: translateY(-5px);
+}
+
+.stage-number {
+    color: var(--red-text);
+    display: block;
+    margin-bottom: 20px;
+}
+
+.timeline-card h3 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.timeline-card p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 420px;
+}
+
+.timeline-card.left p {
+    margin-left: auto;
+}
+
+.stage-tag {
+    display: inline-block;
+    margin-top: 20px;
+    color: #999;
+    font-size: 9px;
+}
+
+.timeline-node {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--red);
+    background: #090909;
+    color: var(--red-text);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    z-index: 3;
+}
+
+.evolution-footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    margin-top: 80px;
+    color: #777;
+}
+
+/* =================================
+   CHAPTER 01 — PAIN
+================================= */
+
+.pain-project {
+    background: #090909;
+    color: #f0eee9;
+    overflow: hidden;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.pain-project-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 650px;
+    overflow: hidden;
+    background: #090909;
+}
+
+.pain-cover-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition: opacity 1.8s ease;
+    z-index: 0;
+}
+
+.pain-project-hero.video-visible .pain-cover-video {
+    opacity: 1;
+}
+
+.pain-cover-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.15) 50%,
+        rgba(0,0,0,.8)
+    );
+}
+
+.pain-project-hero.video-visible .pain-cover-overlay {
+    opacity: 1;
+}
+
+.pain-intro-screen {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #090909;
+    transition: opacity 1.2s ease;
+}
+
+.pain-intro-screen.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#chapterTyping {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(35px, 6vw, 75px);
+    font-weight: 400;
+    color: white;
+    letter-spacing: 2px;
+    min-height: 1.3em;
+    text-align: center;
+}
+
+.pain-loading {
+    width: 220px;
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    opacity: 0;
+    transition: opacity .6s ease;
+}
+
+.pain-loading.show {
+    opacity: 1;
+}
+
+.pain-loading-track {
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,.2);
+    overflow: hidden;
+}
+
+.pain-loading-progress {
+    width: 0%;
+    height: 100%;
+    background: white;
+}
+
+.pain-loading-progress.start {
+    animation: loadingProgress 2.5s linear forwards;
+}
+
+@keyframes loadingProgress {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+
+#loadingPercent {
+    color: white;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.pain-description-label {
+    display: flex;
+    justify-content: space-between;
+    color: var(--red-text);
+    font-size: 10px;
+    letter-spacing: 3px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+/* =================================
+   PAIN EDITORIAL
+================================= */
+
+.pain-editorial {
+    background: #090909;
+    color: #e9e5df;
+    padding: 90px 7% 120px;
+}
+
+.pain-editorial-title {
+    padding: 80px 0 65px;
+    text-align: center;
+}
+
+.pain-editorial-title > span {
+    color: var(--red-text);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.pain-editorial-title h2 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(28px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0 auto;
+    letter-spacing: 1px;
+    max-width: 900px;
+}
+
+.pain-editorial-title h2 span {
+    color: var(--red-text);
+}
+
+.pain-editorial-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 60px 0 120px;
+    border-top: 1px solid #333;
+}
+
+.pain-editorial-text {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.pain-editorial-text p {
+    color: #e9e5df;
+    font-size: 14px;
+    line-height: 2.1;
+    font-weight: 300;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+/* =================================
+   PAIN QUOTE
+================================= */
+
+.pain-quote {
+    position: relative;
+    padding: 80px 8%;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    text-align: center;
+}
+
+.pain-quote-label {
+    color: var(--red-text);
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.pain-quote-mark {
+    font-family: 'Libre Bodoni', serif;
+    font-size: 110px;
+    line-height: 1;
+    color: var(--red-text);
+    margin-top: 45px;
+}
+
+.pain-quote blockquote {
+    max-width: 950px;
+    margin: 0 auto;
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(30px, 5vw, 65px);
+    line-height: 1.3;
+    font-weight: 400;
+    color: #e9e5df;
+}
+
+.pain-quote-author {
+    display: flex;
+    justify-content: space-between;
+    max-width: 950px;
+    margin: 55px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* =================================
+   PAIN TRACK SELECTION
+================================= */
+
+.pain-track-section {
+    padding: 80px 0 100px;
+}
+
+.pain-track-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    border-bottom: 1px solid #333;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+}
+
+.pain-track-heading > div > span {
+    color: var(--red-text);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.pain-track-heading h3 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.pain-track-hint {
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 2px;
+    padding-bottom: 8px;
+}
+
+.pain-track-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    width: 100%;
+    border-top: 1px solid #333;
+    border-left: 1px solid #333;
+}
+
+.pain-track-card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-right: 1px solid #333;
+    border-bottom: 1px solid #333;
+    background: #111;
+    color: #e9e5df;
+    text-align: left;
+    overflow: hidden;
+}
+
+.pain-track-card:nth-child(2n) {
+    border-right: none;
+}
+
+.pain-track-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.pain-track-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pain-track-sound {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 5;
+    padding: 10px 14px;
+    background: rgba(0,0,0,.65);
+    border: 1px solid rgba(255,255,255,.5);
+    color: white;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.pain-track-sound:hover,
+.pain-track-sound.sound-active {
+    background: var(--red);
+    border-color: var(--red);
+}
+
+.pain-track-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 15px 12px;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.pain-track-info span:last-child {
+    color: #777;
+}
+
+/* =================================
+   PAIN GALLERY
+================================= */
+
+.pain-gallery-section {
+    padding: 50px 0 100px;
+}
+
+.pain-gallery-heading {
+    padding: 0 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.pain-gallery-heading > div > span,
+.pain-gallery-heading > span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #999;
+}
+
+.pain-gallery-heading h2 {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: 400;
+    margin: 15px 0 0;
+}
+
+.pain-gallery {
+    display: flex;
+    gap: 18px;
+    padding: 0 6%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    cursor: grab;
+}
+
+.pain-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.pain-gallery-item {
+    flex: 0 0 65%;
+    scroll-snap-align: start;
+}
+
+.pain-gallery-item img {
+    width: 100%;
+    height: 480px;
+    display: block;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: .5s ease;
+}
+
+.pain-gallery-item:hover img {
+    filter: grayscale(0%);
+}
+
+.pain-gallery-item span {
+    display: block;
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+.pain-project-footer {
+    margin: 0 6%;
+    padding: 25px 0;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* =================================
+   CHAPTER 02 — CHAOS 360 HERO
+================================= */
+
+
+
+#chaosVideo {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#chaos360Canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    cursor: grab;
+    touch-action: none;
+}
+
+#chaos360Canvas:active {
+    cursor: grabbing;
+}
+
+#chaos360Canvas canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.chaos-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.48), transparent 65%),
+        linear-gradient(0deg, rgba(0,0,0,.65), transparent 35%);
+}
+
+.chaos-sound {
+    position: absolute;
+    z-index: 4;
+    top: 35px;
+    right: 6%;
+    color: white;
+    background: rgba(0,0,0,.2);
+    border: 1px solid rgba(255,255,255,.5);
+    padding: 12px 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+/* =================================
+   TYPOGRAPHY BREAK
+================================= */
+
+.type-break {
+    padding: 100px 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+.type-break h2 {
+    font-family: 'Libre Bodoni', serif;
+    font-size: clamp(70px, 15vw, 220px);
+    color: var(--red-text);
+    white-space: nowrap;
+    letter-spacing: -8px;
+}
+
+/* =================================
+   GALLERY
+================================= */
+
+.gallery {
+    padding: 100px 5%;
+}
+
+.gallery-title {
+    font-family: 'Libre Bodoni', serif;
+    font-size: 70px;
+    margin-bottom: 60px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    transition: .5s;
+    filter: grayscale(20%);
+}
+
+.gallery-grid img:hover {
+    filter: grayscale(0%);
+    transform: scale(.98);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    padding: 100px 5% 40px;
+    border-top: 1px solid #333;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Libre Bodoni', serif;
+    color: var(--red-text);
+    font-size: clamp(100px, 22vw, 300px);
+    line-height: 1;
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 30px;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media(max-width: 768px) {
+
+    .intro {
+        grid-template-columns: 1fr;
+        padding: 90px 7%;
+        gap: 40px;
+    }
+
+    .artwork-slide {
+        flex: 0 0 90%;
+        height: 50vh;
+    }
+
+    .artwork-header h2 {
+        font-size: 45px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 400px;
+    }
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    .hero h1 {
+        letter-spacing: -5px;
+    }
+
+    .evolution-section {
+        padding: 80px 6%;
+    }
+
+    .evolution-heading {
+        margin-bottom: 70px;
+    }
+
+    .sword-model {
+        left: 24px;
+        width: 70px;
+        opacity: .8;
+    }
+
+    .timeline-item {
+        min-height: 260px;
+        padding-left: 85px;
+    }
+
+    .timeline-card,
+    .timeline-card.left,
+    .timeline-card.right {
+        width: 100%;
+        margin: 0;
+        text-align: left;
+        padding: 20px 10px;
+    }
+
+    .timeline-card.left p {
+        margin-left: 0;
+    }
+
+    .timeline-node {
+        left: 24px;
+        width: 34px;
+        height: 34px;
+    }
+
+    .evolution-footer {
+        font-size: 8px;
+        gap: 15px;
+    }
+
+    .pain-project-hero {
+        min-height: 600px;
+    }
+
+    .pain-editorial {
+        padding: 65px 6% 80px;
+    }
+
+    .pain-editorial-title {
+        padding: 75px 0 45px;
+    }
+
+    .pain-editorial-body {
+        padding: 40px 0 75px;
+    }
+
+    .pain-editorial-text p {
+        font-size: 13px;
+    }
+
+    .pain-track-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pain-track-heading h3 {
+        font-size: 35px;
+    }
+
+    .pain-track-hint {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .pain-track-info {
+        padding: 12px 8px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .pain-track-sound {
+        top: 8px;
+        right: 8px;
+        padding: 7px 9px;
+        font-size: 7px;
+    }
+
+    .pain-gallery-item {
+        flex: 0 0 85%;
+    }
+
+    .pain-gallery-item img {
+        height: 350px;
+    }
+
+    .pain-project-footer {
+        font-size: 7px;
+        gap: 15px;
+    }
+
+    .pain-quote {
+        padding: 65px 4%;
+    }
+
+    .pain-quote-author {
+        margin-top: 40px;
+    }
+
+    .type-break h2 {
+        font-size: 15vw;
+    }
+
+    .gallery-title {
+        font-size: 45px;
+    }
+
+}
+
+/* =================================
+   SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090909;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555;
+}
+
+/* =================================
+   CHAPTER 02 — SCROLL STORYTELLING
+================================= */
+
+/* =================================
+   CHAPTER 02 — NORMAL HERO (NO STICKY)
+================================= */
+
+/* Chapter 02 chỉ chiếm một màn hình, cuộn như section bình thường */
+.chaos-360 {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 620px;
+    overflow: hidden;
+    background: #000;
+}
+
+.chaos-hero {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    isolation: isolate;
+}
+
+/* CHAPTER 02 INTRO SCREEN */
+.chaos-intro-screen {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #090909;
+    color: #fff;
+    transition: opacity 1.2s ease;
+}
+
+.chaos-intro-screen.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.chaos-intro-kicker {
+    margin: 0 0 28px;
+    color: rgba(255,255,255,.55);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+}
+
+#chaosChapterTyping {
+    min-height: 1.4em;
+    margin: 0;
+    color: #fff;
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(34px, 6vw, 76px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.chaos-rotate-line {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 112px;
+    height: 112px;
+    margin-top: 42px;
+    border: 1px solid rgba(255,255,255,.28);
+    border-radius: 50%;
+    opacity: 0;
+    transform: scale(.72);
+    transition: opacity .7s ease, transform .7s cubic-bezier(.16,1,.3,1);
+}
+
+.chaos-rotate-line::before,
+.chaos-rotate-line::after {
+    content: '';
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 50%;
+}
+
+.chaos-rotate-line::before {
+    inset: 9px;
+}
+
+.chaos-rotate-line::after {
+    inset: -6px;
+    border-top-color: #fff;
+    border-right-color: transparent;
+    animation: chaosRingSpin 3s linear infinite;
+}
+
+.chaos-rotate-line span {
+    display: block;
+    color: #fff;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+.chaos-intro-screen.show-rotation .chaos-rotate-line {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.chaos-intro-screen.show-rotation .chaos-rotate-line span {
+    animation: chaosTextSpin 2.4s linear infinite;
+}
+
+.chaos-rotate-caption {
+    margin: 22px 0 0;
+    color: rgba(255,255,255,.45);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 8px;
+    letter-spacing: 4px;
+    opacity: 0;
+    transition: opacity .7s ease .15s;
+}
+
+.chaos-intro-screen.show-rotation .chaos-rotate-caption {
+    opacity: 1;
+}
+
+@keyframes chaosRingSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes chaosTextSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Canvas 360 */
+#chaos360Canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    cursor: grab;
+    touch-action: none;
+}
+
+#chaos360Canvas:active {
+    cursor: grabbing;
+}
+
+#chaos360Canvas canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .chaos-360 { min-height: 560px; }
+    #chaosChapterTyping { padding: 0 20px; }
+}
+
+/* =================================
+   CHAPTER 02 — CHAOS EDITORIAL
+================================= */
+
+.chaos-editorial {
+    position: relative;
+    width: 100%;
+    background: #080808;
+    color: #f1eee9;
+    padding: 120px 7%;
+    overflow: hidden;
+}
+
+.chaos-editorial-inner {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* TOP INFORMATION */
+
+.chaos-editorial-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255,255,255,.25);
+
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,.55);
+}
+
+/* MAIN TITLE */
+
+.chaos-editorial-heading {
+    text-align: center;
+    padding-top: 90px;
+    padding-bottom: 85px;
+}
+
+.chaos-editorial-index {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a9a39a;
+    margin-bottom: 20px;
+}
+
+
+.chaos-editorial-lead {
+    font-family: 'Viaoda Libre', serif;
+    font-size: clamp(25px, 3.5vw, 48px);
+    margin-top: 35px;
+    color: #c9c2b8;
+}
+
+/* ARTICLE LAYOUT */
+
+.chaos-editorial-content {
+    padding-top: 45px;
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.chaos-editorial-copy {
+    max-width: 850px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.chaos-editorial-copy > p {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: clamp(15px, 1.15vw, 18px);
+    font-weight: 300;
+    line-height: 2;
+    color: #c5c1bb;
+
+    margin: 0 0 30px;
+}
+
+/* FEATURED QUOTE */
+
+.chaos-editorial-quote {
+    margin-top: 100px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .chaos-editorial {
+        padding: 85px 6%;
+    }
+
+    .chaos-editorial-top {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .chaos-editorial-heading {
+        padding-top: 75px;
+        padding-bottom: 60px;
+    }
+
+
+    .chaos-editorial-copy > p {
+        font-size: 14px;
+    }
+
+
+}
+/* =================================
+   FIX — CHAOS EDITORIAL TOP GAP
+================================= */
+
+.chaos-editorial {
+    padding-top: 40px !important;
+}
+
+.chaos-editorial-heading {
+    padding-top: 0 !important;
+    padding-bottom: 35px !important;
+}
+
+.chaos-editorial-lead {
+    margin-top: 0 !important;
+}
+
+
+/* Nút điều khiển video */
+.chapter-video-controls {
+    position: absolute;
+    z-index: 5;
+    inset: auto 16px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+}
+.pain-project-hero:not(.video-visible) .chapter-video-controls,
+.chaos-360:not(.is-video-visible) .chapter-video-controls { visibility: hidden; }
+.chapter-video-controls button {
+    padding: 8px 12px;
+    min-height: 44px;
+    color: #fff;
+    background: #151515de;
+    border: 1px solid #fff6;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+.chapter-video-controls button:hover { background: #72101b; }
+#chaosVideo {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    object-fit: cover;
+}
+</style>
+<link rel="stylesheet" href="./src/editorial-effects.css">
+<link rel="stylesheet" href="./src/identity.css">
+<link rel="stylesheet" href="./src/sections.css">
+<script type="module">
+    import { mountEditorialEffects } from "./src/editorial-effects.js";
+    import { mountIdentityGallery, mountIdentityTracks } from "./src/identity-widgets.js";
+    import { mountTimelineModel } from "./src/timeline-model.js";
+    import { mountFinalChapters } from "./src/FinalChapters.jsx";
+    const localAsset = path => path;
+    mountIdentityGallery(document.querySelector(".identity-gallery"), localAsset);
+    mountIdentityTracks(document.querySelector(".identity-track-player"), localAsset);
+    mountEditorialEffects(document);
+    mountTimelineModel(document.querySelector('.sword-model model-viewer'));
+    mountFinalChapters(document.querySelector('#final-chapters-root'));
+</script>
+</head>
+
+<body>
+
+<!-- =================================
+     NAVIGATION
+================================= -->
+
+<nav aria-label="Điều hướng chính">
+    <div class="logo">HVL.</div>
+    <a href="#intro">KHÁM PHÁ ALBUM ↘</a>
+</nav>
+
+<!-- =================================
+     MAIN HERO
+================================= -->
+
+<main>
+<div class="hvl-panel" id="bia">
+<section class="hero" id="top">
+
+    <div class="hero-image" aria-hidden="true"><img src="images/hero.jpg" alt="" fetchpriority="high"></div>
+
+    <div class="hero-content">
+        <div class="hero-small">MCK — NHỮNG BẢN NGÃ</div>
+        <h1>HVL</h1>
+        <div class="hero-sub">KÝ ỨC · BẢN NGÃ · CẢM XÚC</div>
+    </div>
+
+    <a class="scroll" href="#intro">CUỘN ĐỂ KHÁM PHÁ ↓</a>
+
+</section>
+
+<!-- =================================
+     INTRO
+================================= -->
+
+</div>
+<div class="hvl-panel" id="hanh-trinh">
+<section class="intro intro-manifesto" id="intro" aria-label="Lời dẫn">
+
+    <div class="intro-text">
+        <p data-line-reveal>
+            HVL không chỉ là một album. Từng lớp ký ức, bản ngã và cảm xúc
+            dần hé mở những góc khác nhau của người nghệ sĩ mang tên MCK.
+        </p>
+
+        <p data-line-reveal>
+            Một hành trình âm nhạc nơi những cảm xúc,
+            ký ức và bản sắc cá nhân được thể hiện qua
+            nhiều lớp âm thanh và hình ảnh.
+        </p>
+    </div>
+
+</section>
+
+<div class="mck-marquee" role="img" aria-label="MCK" tabindex="0" aria-description="Di chuột hoặc đặt tiêu điểm ở đây để tạm dừng chuyển động.">
+    <div class="mck-marquee-row" aria-hidden="true"><div class="mck-marquee-enter"><div class="mck-marquee-track"><span>MCK MCK MCK MCK MCK</span><span>MCK MCK MCK MCK MCK</span></div></div></div>
+    <div class="mck-marquee-row" aria-hidden="true"><div class="mck-marquee-enter"><div class="mck-marquee-track"><span>MCK MCK MCK MCK MCK</span><span>MCK MCK MCK MCK MCK</span></div></div></div>
+    <div class="mck-marquee-row" aria-hidden="true"><div class="mck-marquee-enter"><div class="mck-marquee-track"><span>MCK MCK MCK MCK MCK</span><span>MCK MCK MCK MCK MCK</span></div></div></div>
+</div>
+<!-- =================================
+     EVOLUTION TIMELINE
+================================= -->
+
+<section class="evolution-section" id="evolution">
+
+    <div class="evolution-heading">
+        <span>NGƯỜI NGHỆ SĨ / HÀNH TRÌNH CHUYỂN MÌNH</span>
+        <h2>HÀNH TRÌNH<br>CỦA MCK</h2>
+        <p>Bốn chặng đường, một bản ngã luôn chuyển mình.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="sword-model">
+            <img class="timeline-model-fallback" src="images/hvl-black-sword-poster.png" alt="Kiếm kim loại đen theo ảnh tham chiếu" loading="lazy">
+            <model-viewer
+                src="models/hvl-black-sword.glb"
+                alt="Kiếm kim loại đen 3D. Giữ và kéo để xoay quanh, dùng phím mũi tên để đổi góc nhìn."
+                camera-controls
+                disable-pan
+                disable-zoom
+                touch-action="pan-y"
+                camera-orbit="0deg 82deg 105%"
+                min-camera-orbit="auto 15deg auto"
+                max-camera-orbit="auto 165deg auto"
+                rotation-per-second="6deg"
+                auto-rotate-delay="2500"
+                interaction-prompt="none"
+                shadow-intensity="0"
+                exposure="2.1"
+                environment-image="images/hvl-sword-studio.hdr">
+            </model-viewer>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card left">
+                <span class="stage-number">KHỞI ĐẦU</span>
+                <h3 data-line-reveal>NHỮNG NĂM ĐẦU</h3>
+                <p>
+                    Những bước đi đầu tiên trong thế giới Rap.
+                    MCK bắt đầu định hình cá tính âm nhạc
+                    qua những thử nghiệm và màu sắc underground.
+                </p>
+                <span class="stage-tag">ĐẶT NỀN MÓNG</span>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card right">
+                <span class="stage-number">BỨT PHÁ</span>
+                <h3 data-line-reveal>99%</h3>
+                <p>
+                    Một dấu mốc quan trọng trong hành trình
+                    âm nhạc. MCK thể hiện rõ hơn cá tính,
+                    phong cách rap và thế giới âm thanh riêng.
+                </p>
+                <span class="stage-tag">ĐỊNH HÌNH BẢN SẮC</span>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card left">
+                <span class="stage-number">TÁI ĐỊNH HÌNH</span>
+                <h3 data-line-reveal>BƯỚC CHUYỂN MÌNH</h3>
+                <p>
+                    Giai đoạn chuyển mình trong tư duy sáng tạo.
+                    Âm nhạc không còn chỉ là kỹ thuật,
+                    mà trở thành nơi thể hiện cảm xúc và bản ngã.
+                </p>
+                <span class="stage-tag">THAY ĐỔI TỪ BÊN TRONG</span>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card right">
+                <span class="stage-number">CHƯƠNG MỚI</span>
+                <h3 data-line-reveal>HVL</h3>
+                <p>
+                    Một chương mới trong hành trình nghệ thuật.
+                    HVL mở ra nhiều khía cạnh về ký ức,
+                    bản sắc và cảm xúc phía sau cái tên MCK.
+                </p>
+                <span class="stage-tag">MỘT BẢN NGÃ MỚI</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CHAPTER 01 — PAIN
+================================= -->
+
+</div>
+<div class="hvl-panel" id="noi-dau">
+<section class="pain-project" id="chapter-01">
+
+    <div class="pain-project-hero" id="painHero">
+
+        <video
+            class="pain-cover-video"
+            id="painVideo"
+            loop muted
+            playsinline
+            preload="none" poster="images/5.jpg">
+            <source src="videos/idk.mp4" type="video/mp4">
+        </video>
+
+        <div class="pain-cover-overlay"></div>
+        <div class="chapter-video-controls">
+            <button type="button" data-video-play>Phát video</button>
+            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+        </div>
+
+        <div class="pain-intro-screen" id="painIntro">
+            <h2 id="chapterTyping"></h2>
+
+            <div class="pain-loading" id="painLoading">
+                <div class="pain-loading-track">
+                    <div class="pain-loading-progress" id="painProgress"></div>
+                </div>
+                <span id="loadingPercent">0%</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PAIN EDITORIAL -->
+
+    <section class="pain-editorial">
+
+        <div class="pain-editorial-title">
+            <h2 data-line-reveal>NHỮNG VẾT XƯỚC CỦA TÌNH YÊU</h2>
+        </div>
+
+        <div class="pain-editorial-body">
+
+            <div class="pain-editorial-text">
+
+                <p>
+                    Với MCK, tình yêu không chỉ là những khoảnh khắc
+                    đẹp đẽ mà còn là những trải nghiệm của mất mát,
+                    tiếc nuối và tổn thương. Trong cuộc trò chuyện với
+                    Vietcetera về album 99%, anh từng chia sẻ mong muốn
+                    âm nhạc có thể truyền tải trọn vẹn cảm giác đau đớn
+                    khi yêu.
+                </p>
+
+                <p>
+                    Đến HVL, những cảm xúc ấy được nhìn lại qua một góc
+                    nhìn trưởng thành hơn. Những mối quan hệ dang dở,
+                    những điều chưa kịp nói và cả những sai lầm trong
+                    quá khứ trở thành chất liệu cho âm nhạc.
+                </p>
+
+                <p>
+                    Nỗi đau không đơn thuần kể về một cuộc tình tan vỡ,
+                    mà còn là hành trình đối diện với những vết xước
+                    bên trong mỗi người — nơi yêu thương, mất mát và
+                    ký ức cùng tồn tại.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- QUOTE -->
+
+        <div class="pain-quote">
+
+            <span class="pain-quote-label">LỜI TỰ SỰ / MCK</span>
+
+            <div class="pain-quote-mark">“</div>
+
+            <blockquote data-line-reveal>
+                Em không che giấu gì cả, cảm xúc của em
+                như thế nào thì em sẽ viết ra như thế.
+            </blockquote>
+
+            <div class="pain-quote-author">
+                <span>MCK</span>
+                <span>PHỎNG VẤN CÙNG VIETCETERA</span>
+            </div>
+
+        </div>
+
+        <!-- TRACK SELECTION -->
+
+        <div class="pain-track-section">
+
+            <div class="pain-track-heading">
+                <div>
+                    <span>NỖI ĐAU / TƯ LIỆU ÂM THANH</span>
+                    <h3>CA KHÚC LIÊN QUAN</h3>
+                </div>
+                <span class="pain-track-hint">CHỌN MỘT CA KHÚC ↗</span>
+            </div>
+
+            <div class="pain-track-grid">
+
+                <div class="pain-track-card">
+                    <div class="pain-track-media">
+                        <video muted loop playsinline preload="none" poster="images/5.jpg">
+                            <source src="videos/LIEM - MCK.mp4" type="video/mp4">
+                        </video>
+                        <div class="chapter-video-controls">
+                            <button type="button" data-video-play>Phát video</button>
+                            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+                        </div>
+                    </div>
+                    <div class="pain-track-info">
+                        <span>BÀI 01</span>
+                        <span>VẾT THƯƠNG</span>
+                    </div>
+                </div>
+
+                <div class="pain-track-card">
+                    <div class="pain-track-media">
+                        <video muted loop playsinline preload="none" poster="images/2.jpg">
+                            <source src="videos/Một Cái Ôm - MCK.mp4" type="video/mp4">
+                        </video>
+                        <div class="chapter-video-controls">
+                            <button type="button" data-video-play>Phát video</button>
+                            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+                        </div>
+                    </div>
+                    <div class="pain-track-info">
+                        <span>BÀI 02</span>
+                        <span>KÝ ỨC</span>
+                    </div>
+                </div>
+
+                <div class="pain-track-card">
+                    <div class="pain-track-media">
+                        <video muted loop playsinline preload="none" poster="images/3.jpg">
+                            <source src="videos/Nếu Như Ta Chẳng Còn - MCK (ft. A$AP Ướt Mi).mp4" type="video/mp4">
+                        </video>
+                        <div class="chapter-video-controls">
+                            <button type="button" data-video-play>Phát video</button>
+                            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+                        </div>
+                    </div>
+                    <div class="pain-track-info">
+                        <span>BÀI 03</span>
+                        <span>MẤT MÁT</span>
+                    </div>
+                </div>
+
+                <div class="pain-track-card">
+                    <div class="pain-track-media">
+                        <video muted loop playsinline preload="none" poster="images/4.jpg">
+                            <source src="videos/NGUYỄN VĂN MƯỜI - MCK (OFFICIAL MUSIC VIDEO).mp4" type="video/mp4">
+                        </video>
+                        <div class="chapter-video-controls">
+                            <button type="button" data-video-play>Phát video</button>
+                            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+                        </div>
+                    </div>
+                    <div class="pain-track-info">
+                        <span>BÀI 04</span>
+                        <span>DƯ ÂM</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAIN GALLERY -->
+
+    
+
+    <div class="pain-project-footer">
+        <span>HVL — MCK</span>
+        <span>CHƯƠNG 01 / NỖI ĐAU</span>
+        <span>HẾT CHƯƠNG 01</span>
+    </div>
+
+</section>
+
+<!-- =================================
+     CHAPTER 02 — CHAOS 360
+     ĐÃ ĐƯA RA NGOÀI CHAPTER 01
+================================= -->
+
+
+</div>
+<div class="hvl-panel" id="hon-loan">
+<section class="chaos-360" id="chaos360">
+
+    <div class="chaos-hero">
+
+        <div class="chaos-intro-screen" id="chaosIntro">
+            <p class="chaos-intro-kicker">HVL — TƯ LIỆU HÌNH ẢNH / 002</p>
+            <h2 id="chaosChapterTyping"></h2>
+            <div class="chaos-rotate-line" aria-label="360 độ">
+                <span>360°</span>
+            </div>
+            <p class="chaos-rotate-caption">TRẢI NGHIỆM TOÀN CẢNH 360°</p>
+        </div>
+
+        <video id="chaosVideo" loop muted playsinline preload="none" poster="images/6.jpg">
+            <source src="videos/360.mp4" type="video/mp4">
+        </video>
+
+        <div id="chaos360Canvas"></div>
+
+        <div class="chaos-overlay"></div>
+
+        <div class="chapter-video-controls">
+            <button type="button" data-video-play>Phát video</button>
+            <button type="button" data-video-sound aria-pressed="false">Bật tiếng</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     CHAPTER 02 — CHAOS EDITORIAL
+================================= -->
+
+<section class="chaos-editorial" id="chaosEditorial" aria-labelledby="chaos-editorial-title">
+
+    <div class="chaos-editorial-inner">
+
+        <!-- TOP INFORMATION -->
+
+        <!-- TITLE -->
+        <div class="chaos-editorial-heading">
+
+
+            <h2 class="chaos-editorial-lead" id="chaos-editorial-title" data-line-reveal>
+                Khi những bản ngã va chạm.
+            </h2>
+        </div>
+
+        <!-- ARTICLE CONTENT -->
+        <div class="chaos-editorial-content">
+
+            <div class="chaos-editorial-copy">
+
+                <p>
+                    Bên trong mỗi con người luôn tồn tại nhiều phiên bản khác nhau.
+                    Có lúc nổi loạn, bất cần; có lúc dịu dàng, yếu đuối.
+                    Chúng không ngừng va chạm, tạo nên những mâu thuẫn khó gọi tên.
+                </p>
+
+                <p>
+                    Trong HVL, Hỗn loạn mở ra một thế giới nơi những bản ngã ấy
+                    cùng tồn tại. Thông qua âm nhạc và hình ảnh siêu thực,
+                    MCK thể hiện những trạng thái đối lập của chính mình,
+                    phá vỡ hình ảnh quen thuộc để bước vào một quá trình biến đổi.
+                </p>
+
+                <p>
+                    Hỗn loạn không đơn thuần là mất kiểm soát.
+                    Đôi khi, đó là điều cần thiết để phá bỏ những khuôn mẫu cũ
+                    và tìm thấy một phiên bản khác của bản thân.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- FEATURED QUOTE -->
+        <div class="pain-quote chaos-editorial-quote">
+            <span class="pain-quote-label">TRÍCH DẪN / 02</span>
+            <div class="pain-quote-mark" aria-hidden="true">“</div>
+            <blockquote data-line-reveal>
+                Giết chết những nhân cách cũ để biến thành một nhân cách mới.
+            </blockquote>
+            <div class="pain-quote-author">
+                <span>PHƯƠNG VŨ</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     TYPOGRAPHY BREAK
+================================= -->
+
+<section class="identity-section" aria-labelledby="identity-title">
+  <div class="chaos-editorial-heading identity-gallery-heading">
+    <h2 class="chaos-editorial-lead" id="identity-title" data-line-reveal>
+      MỘT CON NGƯỜI, NHIỀU BẢN NGÃ.
+    </h2>
+  </div>
+  <div class="identity-gallery" role="group" aria-label="Các bản ngã của MCK"></div>
+
+  <div class="chaos-editorial identity-editorial">
+    <div class="chaos-editorial-inner">
+      <div class="chaos-editorial-content">
+        <div class="chaos-editorial-copy">
+          <p>Không có một phiên bản duy nhất đại diện cho MCK. Phía sau hình ảnh nghệ sĩ là những trạng thái đối lập: vui vẻ, dịu dàng, nổi loạn và hỗn loạn.</p>
+          <p>Thông qua những nhân vật lặp lại và hình tượng MCK xuất hiện trong nhiều diện mạo khác nhau, thế giới HVL đặt ra câu hỏi về bản sắc và những phiên bản cùng tồn tại bên trong một con người.</p>
+        </div>
+      </div>
+      <div class="pain-quote chaos-editorial-quote identity-quote">
+        <div class="pain-quote-mark" aria-hidden="true">“</div>
+        <blockquote data-line-reveal>Âm nhạc của MCK vốn có rất nhiều trạng thái cảm xúc – vui, buồn, hỗn loạn.</blockquote>
+      </div>
+    </div>
+  </div>
+  <section class="identity-tracks" aria-labelledby="identity-tracks-title">
+    <h2 class="identity-player-label" id="identity-tracks-title">TUYỂN TẬP CA KHÚC</h2>
+    <div class="identity-track-player" role="group" aria-label="Bốn bài nhạc của chương Hỗn loạn"></div>
+  </section>
+</section>
+
+<section id="conflict" aria-labelledby="conflict-title">
+  <div class="hero conflict-hero" data-water-highlight="0.068">
+    <div class="hero-image" data-hero-zoom data-parallax="0.10">
+      <img src="images/camkiem.jpg" alt="Nhân vật cầm thanh kiếm trong bóng tối" loading="lazy">
+    </div>
+  </div>
+  <div class="chaos-editorial conflict-copy">
+    <div class="chaos-editorial-inner">
+      <div class="chaos-editorial-heading">
+        <h2 class="chaos-editorial-lead" id="conflict-title" data-line-reveal>Sự xung đột.</h2>
+      </div>
+      <div class="chaos-editorial-content">
+        <div class="chaos-editorial-copy">
+        <p>Hành trình tạo nên HVL không phải lúc nào cũng suôn sẻ. Trong cuộc phỏng vấn với Kenh14, MCK kể về một phiên bản 23 bài. Đội ngũ tiếp tục phát triển ý tưởng, có lúc vượt quá 30 bài, rồi biên tập lại để chọn ra 30 ca khúc cho bản phát hành.</p>
+        <p>Phải bắt đầu lại từ đầu, MCK cùng N0L4B3L dành gần ba năm để xây dựng một thế giới âm nhạc mới. Đằng sau 30 ca khúc là những áp lực sáng tạo, những lần chỉnh sửa liên tục và cả khoảng thời gian nam rapper mất phương hướng, không còn xác định được mục đích mình đang theo đuổi.</p>
+        <p>Như MCK chia sẻ, điều khó khăn nhất không nằm ở việc hoàn thành âm nhạc, mà là tìm lại lý do để tiếp tục. Sau cùng, anh nhận ra mình cần làm album này trước hết cho chính bản thân mình.</p>
+        </div>
+      </div>
+      <div class="pain-quote chaos-editorial-quote conflict-quote">
+        <div class="pain-quote-mark" aria-hidden="true">“</div>
+        <blockquote data-line-reveal>Khó nhất là đi tìm mục đích khi làm tất cả những việc này</blockquote>
+        <div class="pain-quote-author"><span>MCK</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<div id="final-chapters-root"></div>
+</main>
+<footer class="magazine-footer">
+    <span>HVL. / MCK</span>
+    <a href="#top">Về đầu trang ↑</a>
+</footer>
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script type="module">
+
+/* IMPORT THREE.JS */
+
+import * as THREE from 'three';
+
+
+/* =================================
+   CHAPTER 01 INTRO SEQUENCE
+================================= */
+
+const painHero = document.getElementById("painHero");
+const reduceVideoMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+function bindVideo(container, ready = () => true) {
+    const video = container.querySelector("video");
+    const play = container.querySelector("[data-video-play]");
+    const sound = container.querySelector("[data-video-sound]");
+    let isVisible = false;
+    let wantsPlayback;
+
+    function updateControls() {
+        play.textContent = video.paused ? (wantsPlayback === false ? "Tiếp tục" : "Phát video") : "Tạm dừng";
+        sound.textContent = video.muted ? "Bật tiếng" : "Tắt tiếng";
+        sound.setAttribute("aria-pressed", String(!video.muted));
+    }
+
+    function sync() {
+        if (isVisible && !document.hidden && ready() && (wantsPlayback ?? !reduceVideoMotion.matches)) {
+            video.play().catch(updateControls);
+        } else {
+            video.pause();
+        }
+        updateControls();
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+        isVisible = entry.isIntersecting;
+        sync();
+    });
+    observer.observe(container);
+    for (const event of ["play", "pause", "volumechange"]) video.addEventListener(event, updateControls);
+    play.addEventListener("click", () => {
+        wantsPlayback = video.paused;
+        sync();
+    });
+    sound.addEventListener("click", () => { video.muted = !video.muted; });
+    document.addEventListener("visibilitychange", sync);
+    reduceVideoMotion.addEventListener("change", sync);
+    updateControls();
+    return sync;
+}
+
+const syncPainVideo = bindVideo(painHero, () => painHero.classList.contains("video-visible"));
+
+const painIntro = document.getElementById("painIntro");
+const chapterTyping = document.getElementById("chapterTyping");
+
+const painLoading = document.getElementById("painLoading");
+const painProgress = document.getElementById("painProgress");
+const loadingPercent = document.getElementById("loadingPercent");
+
+const chapterText = "Chương 1: Nỗi đau";
+
+let sequenceStarted = false;
+
+
+/* TYPEWRITER EFFECT */
+
+function typeChapter(index = 0) {
+
+    if (index < chapterText.length) {
+
+        chapterTyping.textContent += chapterText.charAt(index);
+
+        setTimeout(() => {
+            typeChapter(index + 1);
+        }, 110);
+
+    } else {
+
+        setTimeout(() => {
+
+            chapterTyping.style.transition = "opacity 1s ease";
+            chapterTyping.style.opacity = "0";
+
+            setTimeout(() => {
+                startLoading();
+            }, 1100);
+
+        }, 700);
+
+    }
+
+}
+
+
+/* LOADING BAR */
+
+function startLoading() {
+
+    painLoading.classList.add("show");
+    painProgress.classList.add("start");
+
+    let percent = 0;
+
+    const counter = setInterval(() => {
+
+        percent++;
+
+        loadingPercent.textContent = percent + "%";
+
+        if (percent >= 100) {
+
+            clearInterval(counter);
+
+            setTimeout(() => {
+                showVideo();
+            }, 300);
+
+        }
+
+    }, 25);
+
+}
+
+
+/* SHOW VIDEO */
+
+function showVideo() {
+
+    painIntro.classList.add("fade-out");
+    painHero.classList.add("video-visible");
+
+    syncPainVideo();
+
+    setTimeout(() => {
+        painIntro.style.display = "none";
+    }, 1300);
+
+}
+
+
+/* TRIGGER WHEN SCROLL TO CHAPTER 01 */
+
+if (painHero) {
+
+    const painObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting && !sequenceStarted) {
+
+                sequenceStarted = true;
+
+                if (reduceVideoMotion.matches) showVideo();
+                else typeChapter();
+
+                painObserver.disconnect();
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.35
+    });
+
+    painObserver.observe(painHero);
+
+}
+
+
+document.querySelectorAll("#chapter-01 .pain-track-media").forEach(media => bindVideo(media));
+
+/* =================================
+   CHAPTER 02 — CHAOS 360
+================================= */
+
+const chaosContainer = document.getElementById('chaos360Canvas');
+const chaosVideo = document.getElementById('chaosVideo');
+const chaosSection = document.getElementById('chaos360');
+const syncChaosVideo = bindVideo(chaosSection, () => chaosSection.classList.contains('is-video-visible'));
+
+function mountChaosPanorama() {
+
+    /* THREE.JS SCENE */
+
+    const chaosScene = new THREE.Scene();
+
+    const chaosCamera = new THREE.PerspectiveCamera(
+        75,
+        chaosContainer.clientWidth / chaosContainer.clientHeight,
+        0.1,
+        1100
+    );
+
+    let chaosRenderer;
+    try {
+        chaosRenderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+    } catch {
+        chaosContainer.hidden = true;
+        return;
+    }
+
+    chaosRenderer.setPixelRatio(
+        Math.min(window.devicePixelRatio, 2)
+    );
+
+    chaosRenderer.setSize(
+        chaosContainer.clientWidth,
+        chaosContainer.clientHeight
+    );
+
+    chaosContainer.appendChild(chaosRenderer.domElement);
+
+
+    /* VIDEO SPHERE */
+
+    const chaosGeometry = new THREE.SphereGeometry(
+        500,
+        64,
+        40
+    );
+
+    chaosGeometry.scale(-1, 1, 1);
+
+    const chaosTexture = new THREE.VideoTexture(chaosVideo);
+
+    chaosTexture.colorSpace = THREE.SRGBColorSpace;
+    chaosTexture.minFilter = THREE.LinearFilter;
+    chaosTexture.magFilter = THREE.LinearFilter;
+
+    const chaosMaterial = new THREE.MeshBasicMaterial({
+        map: chaosTexture,
+        side: THREE.FrontSide
+    });
+
+    const chaosSphere = new THREE.Mesh(
+        chaosGeometry,
+        chaosMaterial
+    );
+
+    chaosScene.add(chaosSphere);
+
+
+    /* CAMERA ROTATION */
+
+    let lon = 0;
+    let lat = 0;
+
+    let targetLon = 0;
+    let targetLat = 0;
+
+    const sensitivity = 0.15;
+
+    chaosCamera.position.set(0, 0, 0);
+
+
+    /* MOUSE AND TOUCH CONTROL */
+
+    let isDragging = false;
+
+    let startX = 0;
+    let startY = 0;
+
+    let startLon = 0;
+    let startLat = 0;
+
+    chaosContainer.style.touchAction = 'none';
+
+    chaosContainer.addEventListener('pointerdown', (e) => {
+
+        isDragging = true;
+
+        startX = e.clientX;
+        startY = e.clientY;
+
+        startLon = targetLon;
+        startLat = targetLat;
+
+        chaosContainer.setPointerCapture(e.pointerId);
+
+    });
+
+    chaosContainer.addEventListener('pointermove', (e) => {
+
+        if (!isDragging) return;
+
+        const deltaX = e.clientX - startX;
+        const deltaY = e.clientY - startY;
+
+        targetLon = startLon - deltaX * sensitivity;
+
+        targetLat = startLat + deltaY * sensitivity;
+
+        targetLat = Math.max(
+            -85,
+            Math.min(85, targetLat)
+        );
+
+    });
+
+    function stopChaosDragging() {
+        isDragging = false;
+    }
+
+    chaosContainer.addEventListener('pointerup', stopChaosDragging);
+    chaosContainer.addEventListener('pointercancel', stopChaosDragging);
+
+
+    /* CAMERA ANIMATION */
+
+    function animateChaos() {
+
+        requestAnimationFrame(animateChaos);
+        const settled = Math.abs(targetLon - lon) + Math.abs(targetLat - lat) < .02;
+        if (chaosVideo.readyState < 2 || (chaosVideo.paused && settled)) return;
+
+        lon += (targetLon - lon) * 0.08;
+        lat += (targetLat - lat) * 0.08;
+
+        const phi = THREE.MathUtils.degToRad(90 - lat);
+        const theta = THREE.MathUtils.degToRad(lon);
+
+        const x = 500 * Math.sin(phi) * Math.cos(theta);
+        const y = 500 * Math.cos(phi);
+        const z = 500 * Math.sin(phi) * Math.sin(theta);
+
+        chaosCamera.lookAt(x, y, z);
+
+        chaosRenderer.render(chaosScene, chaosCamera);
+
+    }
+
+    animateChaos();
+
+
+    /* RESIZE */
+
+    new ResizeObserver(() => {
+
+        const width = chaosContainer.clientWidth;
+        const height = chaosContainer.clientHeight;
+
+        if (!width || !height) return;
+
+        chaosCamera.aspect = width / height;
+        chaosCamera.updateProjectionMatrix();
+
+        chaosRenderer.setSize(width, height);
+
+    }).observe(chaosContainer);
+}
+
+/* =================================
+   CHAPTER 02 — INTRO SEQUENCE
+   Chạy như Chapter 01, không ghim màn hình
+================================= */
+
+const chaosIntro = document.getElementById('chaosIntro');
+const chaosChapterTyping = document.getElementById('chaosChapterTyping');
+
+const chaosChapterText = 'Chương 2: Hỗn loạn';
+let chaosSequenceStarted = false;
+
+function typeChaosChapter(index = 0) {
+
+    if (!chaosChapterTyping || !chaosIntro) return;
+
+    if (index < chaosChapterText.length) {
+
+        chaosChapterTyping.textContent += chaosChapterText.charAt(index);
+
+        setTimeout(() => {
+            typeChaosChapter(index + 1);
+        }, 105);
+
+    } else {
+
+        /* Sau khi gõ xong, hiện chuyển động xoay 360° */
+        setTimeout(() => {
+
+            chaosIntro.classList.add('show-rotation');
+
+            /* Giữ hiệu ứng xoay một nhịp rồi mở video */
+            setTimeout(showChaosVideo, 1900);
+
+        }, 500);
+
+    }
+
+}
+
+function showChaosVideo() {
+
+    if (!chaosSection || !chaosIntro) return;
+
+    chaosSection.classList.add('is-video-visible');
+    chaosIntro.classList.add('fade-out');
+
+    syncChaosVideo();
+
+    setTimeout(() => {
+        chaosIntro.style.display = 'none';
+    }, 1300);
+
+}
+
+/* Bắt đầu intro khi người xem cuộn tới Chapter 02 */
+if (chaosSection && chaosIntro && chaosChapterTyping) {
+
+    const chaosIntroObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting && !chaosSequenceStarted) {
+
+                chaosSequenceStarted = true;
+
+                if (reduceVideoMotion.matches) showChaosVideo();
+                else typeChaosChapter();
+                chaosVideo.addEventListener('playing', mountChaosPanorama, { once: true });
+                chaosIntroObserver.disconnect();
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.35
+    });
+
+    chaosIntroObserver.observe(chaosSection);
+
+}
+
+</script>
+
+</body>
+</html>

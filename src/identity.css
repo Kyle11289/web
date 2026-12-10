@@ -1,0 +1,978 @@
+.hvl-panel .identity-gallery-heading {
+    padding: clamp(64px, 8vw, 112px) var(--article-gutter) 28px !important;
+}
+
+/* =========================================================================
+   PHYSICAL NOIR DETECTIVE CORKBOARD — REALISTIC WOOL YARN STAR
+   ========================================================================= */
+.identity-gallery {
+    position: relative;
+    height: auto !important;
+    padding: 28px var(--article-gutter) clamp(44px, 6vw, 76px);
+    overflow-x: clip;
+}
+
+/* Mitered dark weathered espresso-wood frame (adapted from ref wooden frame to noir palette) */
+.identity-board-frame {
+    position: relative;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: clamp(14px, 1.9vw, 24px);
+    background:
+        repeating-linear-gradient(
+            90deg,
+            rgba(255, 255, 255, .018) 0 2px,
+            transparent 2px 7px
+        ),
+        linear-gradient(155deg, #3a3029 0%, #261f1b 45%, #1c1613 100%);
+    border: 1px solid #4d4036;
+    box-shadow:
+        0 38px 96px rgba(0, 0, 0, .92),
+        inset 0 2px 2px rgba(255, 245, 235, .14),
+        inset 0 -2px 4px rgba(0, 0, 0, .75);
+}
+
+/* Dark charcoal-umber speckled corkboard surface (overflow visible so corner papers overlap wood frame like ref) */
+.identity-board-canvas {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10.6;
+    min-height: 580px;
+    overflow: visible;
+    background:
+        radial-gradient(ellipse 68% 64% at 50% 48%, #2e2621 0%, #201a16 55%, #14100e 100%);
+    box-shadow:
+        inset 0 8px 26px rgba(0, 0, 0, .88),
+        inset 0 0 0 2px rgba(0, 0, 0, .55);
+    isolation: isolate;
+}
+
+.identity-board-cork-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: .92;
+}
+
+/* Warm overhead crime-room tungsten lamp vignette */
+.identity-board-surface {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    background:
+        radial-gradient(ellipse 56% 52% at 50% 50%, rgba(255, 224, 198, .06) 0%, transparent 62%),
+        radial-gradient(ellipse 92% 92% at 50% 50%, transparent 48%, rgba(0, 0, 0, .62) 100%);
+}
+
+.identity-board-nodes {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+}
+
+/* =========================================================================
+   PHYSICAL PAPER PROPS: NEWSPAPER, CASE FLYER, NOTEBOOK, STICKY NOTES
+   ========================================================================= */
+.identity-board-props {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    user-select: none;
+}
+
+.board-prop {
+    position: absolute;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .68), 0 2px 6px rgba(0, 0, 0, .58);
+}
+
+.prop-pin {
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    z-index: 4;
+    pointer-events: none;
+}
+.prop-pin-img {
+    position: absolute;
+    display: block;
+    max-width: none;
+    height: auto;
+    pointer-events: none;
+    filter: drop-shadow(2px 4px 5px rgba(0, 0, 0, .72));
+}
+.prop-pin-img.is-tack {
+    width: 26px;
+    left: 1px;
+    bottom: 0;
+}
+.prop-pin-img.is-needle {
+    width: 34px;
+    left: -13px;
+    top: -12px;
+}
+
+/* Top-right Newspaper Clipping overlapping frame corner */
+.prop-newspaper {
+    top: -3.5%;
+    right: -2.2%;
+    width: 20%;
+    padding: 12px 11px 10px;
+    background: linear-gradient(155deg, #dcd5c6 0%, #c8bfae 100%);
+    color: #1b1815;
+    transform: rotate(-7.5deg);
+    border: 1px solid rgba(0, 0, 0, .2);
+    z-index: 4;
+}
+.prop-newspaper .prop-pin { top: 10px; left: 16%; }
+.news-head {
+    font: 700 10px / 1.15 'HVL Anton', sans-serif;
+    letter-spacing: .03em;
+    border-bottom: 1.5px solid #2b2622;
+    padding-bottom: 4px;
+    margin-bottom: 6px;
+}
+.news-body {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 6px;
+    align-items: start;
+}
+.news-body p {
+    margin: 0;
+    font: 500 8px / 1.4 'HVL Cormorant', serif;
+    color: #2c2723;
+}
+.news-body img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 3.6;
+    object-fit: cover;
+    filter: grayscale(1) contrast(1.25);
+}
+
+/* Mid-right Red-Framed Case File Flyer */
+.prop-flyer {
+    top: 32%;
+    right: -3.2%;
+    width: 16.5%;
+    padding: 8px;
+    background: linear-gradient(160deg, #e0d9cc 0%, #cec5b6 100%);
+    color: #1f1b18;
+    transform: rotate(9.5deg);
+    z-index: 4;
+}
+.prop-flyer .prop-pin { top: 6px; left: 18%; }
+.flyer-box {
+    border: 1.5px solid #96161f;
+    padding: 7px 6px;
+    text-align: center;
+}
+.flyer-stamp {
+    font: 700 12px / 1.05 'HVL Anton', sans-serif;
+    letter-spacing: .06em;
+    color: #96161f;
+    border-bottom: 1px solid #96161f;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+}
+.flyer-sub {
+    font: 700 7.5px / 1.3 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .08em;
+    color: #2b2522;
+    margin-bottom: 4px;
+}
+.flyer-line {
+    margin: 0 0 4px;
+    font: 700 7px / 1.3 'Be Vietnam Pro', sans-serif;
+    color: #1b1715;
+}
+.flyer-small {
+    margin: 0;
+    font: 500 6.5px / 1.4 'Be Vietnam Pro', sans-serif;
+    color: #4a423b;
+}
+
+/* Bottom-left Lined Spiral Notebook Page */
+.prop-notebook {
+    bottom: -4.5%;
+    left: -2.8%;
+    width: 23.5%;
+    padding: 18px 13px 14px;
+    background:
+        repeating-linear-gradient(
+            180deg,
+            transparent 0 15px,
+            rgba(74, 88, 110, .24) 15px 16px
+        ),
+        linear-gradient(160deg, #ded7ca 0%, #ccc4b4 100%);
+    color: #201d1a;
+    transform: rotate(-21deg);
+    z-index: 5;
+}
+.prop-notebook .prop-pin { top: 10px; left: 52%; }
+.notebook-holes {
+    position: absolute;
+    top: 5px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    justify-content: space-between;
+}
+.notebook-holes i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1b1613;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, .8);
+}
+.notebook-title {
+    font: 400 10px / 1.15 'HVL Anton', sans-serif;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: #7c131b;
+    margin-bottom: 6px;
+}
+.prop-notebook p {
+    margin: 0 0 5px;
+    font: 500 9.5px / 1.48 'HVL Cormorant', serif;
+    color: #231f1c;
+}
+.notebook-foot {
+    margin-top: 6px;
+    font: 700 7.5px / 1.2 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .08em;
+    color: #1b1715;
+}
+
+/* Studio / Archival Evidence Cards */
+.prop-card {
+    padding: 9px 11px 8px;
+    background: linear-gradient(155deg, #1b1818 0%, #100e0f 100%);
+    color: #ece6dc;
+    border: 1px solid rgba(255, 255, 255, .18);
+    text-align: center;
+}
+.prop-card strong {
+    display: block;
+    font: 400 12px / 1.1 'HVL Anton', sans-serif;
+    letter-spacing: .1em;
+}
+.prop-card span {
+    display: block;
+    margin-top: 3px;
+    font: 500 6.8px / 1.2 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .12em;
+    color: #b7afa4;
+}
+.card-studio {
+    top: 6%;
+    left: 53%;
+    width: 11.5%;
+    transform: rotate(3.2deg);
+}
+.card-tag {
+    bottom: 22%;
+    left: 34%;
+    width: 11%;
+    background: linear-gradient(155deg, #d7cfc0 0%, #c2b8a6 100%);
+    color: #1a1715;
+    transform: rotate(-11deg);
+}
+.card-tag span { color: #4b433b; }
+
+/* Vintage Muted Sticky Notes (olive-manila parchment — web heading font) */
+.prop-sticky {
+    display: grid;
+    place-items: center;
+    width: 7.4%;
+    aspect-ratio: 1 / .92;
+    background: linear-gradient(160deg, #d2cca3 0%, #bdb68b 100%);
+    color: #24211c;
+    font: 400 17px / 1 'HVL Anton', sans-serif;
+    letter-spacing: .04em;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, .58);
+    z-index: 5;
+}
+.sticky-x { top: 20%; left: 5.8%; transform: rotate(-18deg); font-size: 22px; z-index: 6; }
+.sticky-2 { top: 8%; left: 29%; transform: rotate(2.5deg); }
+.sticky-3 { top: 37%; left: 26%; transform: rotate(-4deg); }
+.sticky-4 { top: 56%; left: 5.5%; transform: rotate(-12deg); font-size: 19px; }
+.sticky-suspects {
+    top: 49%;
+    left: 30%;
+    width: 8.6%;
+    aspect-ratio: 1.35 / 1;
+    transform: rotate(3deg);
+    font-family: 'HVL Anton', sans-serif;
+    font-size: 12px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+.sticky-top-r {
+    top: 8%;
+    left: 71%;
+    width: 8.4%;
+    aspect-ratio: 1.4 / 1;
+    transform: rotate(-8deg);
+    font-size: 12px;
+    font-style: normal;
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    letter-spacing: .06em;
+}
+
+/* Additional Layered Detective Props: Torn Clipping, Taped Memo, Cassette Strip, Receipt, Backstage Pass, Stamp Slip */
+.prop-clipping {
+    top: 2%;
+    left: 22.5%;
+    width: 14.5%;
+    padding: 8px 9px 7px;
+    background: linear-gradient(160deg, #d8d1c2 0%, #c4bba8 100%);
+    color: #211d1a;
+    transform: rotate(-3.5deg);
+    z-index: 2;
+}
+.clip-kicker {
+    font: 400 8.5px / 1.1 'HVL Anton', sans-serif;
+    letter-spacing: .08em;
+    color: #7c131b;
+    margin-bottom: 3px;
+}
+.prop-clipping p {
+    margin: 0;
+    font: 500 8.5px / 1.38 'HVL Cormorant', serif;
+}
+
+.prop-taped-note {
+    top: 60%;
+    left: 11.5%;
+    width: 11.2%;
+    padding: 13px 8px 9px 12px;
+    background:
+        repeating-linear-gradient(180deg, transparent 0 11px, rgba(70, 62, 54, .22) 11px 12px),
+        linear-gradient(160deg, #e2d9cb 0%, #d0c6b6 100%);
+    color: #221e1b;
+    border-left: 3px dotted rgba(40, 32, 26, .45);
+    transform: rotate(6.5deg);
+    z-index: 4;
+}
+.amber-tape {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    width: 34px;
+    height: 15px;
+    margin-left: -17px;
+    background: linear-gradient(155deg, rgba(196, 134, 24, .88), rgba(160, 102, 14, .84));
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .4);
+    transform: rotate(-3deg);
+}
+.taped-head {
+    font: 400 8.5px / 1.15 'HVL Anton', sans-serif;
+    letter-spacing: .06em;
+    color: #82141c;
+    margin-bottom: 3px;
+}
+.prop-taped-note p {
+    margin: 0 0 2px;
+    font: 500 8.8px / 1.35 'HVL Cormorant', serif;
+}
+
+.prop-tape-list {
+    top: 37%;
+    left: 64.5%;
+    width: 11.2%;
+    padding: 10px 8px 8px;
+    background: linear-gradient(160deg, #191617 0%, #0e0c0d 100%);
+    color: #e6dfd5;
+    border: 1px solid rgba(255, 255, 255, .14);
+    transform: rotate(5.2deg);
+    z-index: 2;
+}
+.tape-head {
+    font: 700 6.8px / 1.2 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .1em;
+    color: #d92b38;
+    border-bottom: 1px solid rgba(255, 255, 255, .14);
+    padding-bottom: 3px;
+    margin-bottom: 4px;
+}
+.prop-tape-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font: 500 6.8px / 1.55 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .05em;
+}
+
+.prop-receipt {
+    bottom: 24%;
+    left: 36.5%;
+    width: 10.2%;
+    padding: 10px 7px 7px;
+    background: linear-gradient(160deg, #ded7c9 0%, #cbc2b2 100%);
+    color: #1f1b18;
+    transform: rotate(7.5deg);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    z-index: 2;
+}
+.prop-receipt strong { display: block; font: 400 8.5px / 1.15 'HVL Anton', sans-serif; letter-spacing: .06em; margin-bottom: 3px; }
+.prop-receipt span { display: block; font-size: 6.2px; line-height: 1.5; color: #4a423a; }
+
+.prop-pass {
+    bottom: 25%;
+    right: 6.5%;
+    width: 9.2%;
+    padding: 10px 6px 7px;
+    background: linear-gradient(160deg, #211417 0%, #110a0c 100%);
+    border: 1px solid rgba(200, 32, 46, .48);
+    color: #f0e9df;
+    text-align: center;
+    transform: rotate(-8.5deg);
+    z-index: 4;
+}
+.pass-badge {
+    display: inline-block;
+    padding: 2px 5px;
+    margin-bottom: 4px;
+    background: #9c141f;
+    color: #fff;
+    font: 700 6px / 1 'Be Vietnam Pro', sans-serif;
+    letter-spacing: .1em;
+}
+.prop-pass strong { display: block; font: 400 11px / 1.05 'HVL Anton', sans-serif; letter-spacing: .1em; }
+.prop-pass span { display: block; margin-top: 2px; font: 500 6.2px / 1.2 'Be Vietnam Pro', sans-serif; color: #c9bfb5; letter-spacing: .1em; }
+
+.prop-stamp-slip {
+    top: 29.5%;
+    left: 34%;
+    padding: 4px 8px;
+    background: rgba(218, 210, 195, .92);
+    border: 1.5px solid #96161f;
+    color: #96161f;
+    font: 700 8px / 1 'HVL Anton', sans-serif;
+    letter-spacing: .1em;
+    transform: rotate(-9deg);
+    z-index: 4;
+}
+
+.yarn-thread.is-extra {
+    stroke: #750d15;
+    opacity: .76;
+}
+
+/* Larger Bottom Kraft Card ("AI LÀ HOÀNG LONG?" like "I NEED YOUR HELP!" in ref) */
+.prop-kraft {
+    bottom: -2%;
+    left: 57.5%;
+    width: 14.5%;
+    aspect-ratio: 1.05 / 1;
+    display: grid;
+    place-items: center;
+    padding: 14px 10px 8px;
+    background: linear-gradient(160deg, #b89f7d 0%, #9c8464 100%);
+    color: #1d1814;
+    text-align: center;
+    font: 400 16px / 1.2 'HVL Anton', sans-serif;
+    letter-spacing: .04em;
+    transform: rotate(3.4deg);
+    z-index: 4;
+}
+.prop-kraft .prop-pin { top: auto; bottom: 8px; left: 22%; }
+
+/* Top-left tilted Polaroid-style print (matches twin photo on top-left of ref) */
+.identity-pin-card.is-polaroid {
+    padding: 7px 7px 18px;
+    background: linear-gradient(165deg, #e2dcd0 0%, #cdc5b7 100%);
+}
+.identity-pin-card.is-polaroid .identity-photo-frame {
+    border-color: rgba(0, 0, 0, .18);
+}
+
+/* Physical Borderless Photographic Prints (NO UI card chrome, NO captions) */
+.identity-pin-card {
+    position: absolute;
+    left: var(--nx);
+    top: var(--ny);
+    width: var(--nw, 15%);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow:
+        0 10px 22px rgba(0, 0, 0, .74),
+        0 2px 5px rgba(0, 0, 0, .65);
+    transform: translate(-50%, -50%) rotate(var(--nrot));
+    cursor: pointer;
+    z-index: 3;
+    transition:
+        transform .32s cubic-bezier(.16, 1, .3, 1),
+        box-shadow .32s ease,
+        filter .26s ease;
+}
+
+/* Supporting edge photos sit slightly deeper behind the main star photos */
+.identity-pin-card.is-support {
+    z-index: 2;
+    filter: brightness(.82) contrast(1.06);
+}
+
+/* Central MCK portrait sits cleanly inside the wide open center of the wool star */
+.identity-pin-card.is-center {
+    width: var(--nw, 18.6%);
+    z-index: 7;
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, .86),
+        0 4px 10px rgba(0, 0, 0, .74);
+}
+
+.identity-pin-card:hover,
+.identity-pin-card:focus-visible {
+    transform: translate(-50%, -50%) rotate(calc(var(--nrot) * .35)) scale(1.06);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, .92);
+    filter: brightness(1.04) contrast(1.06);
+    z-index: 9;
+    outline: none;
+}
+
+.identity-photo-frame {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: var(--ar, 4 / 3);
+    overflow: hidden;
+    background: #121010;
+    border: 1px solid rgba(245, 238, 228, .14);
+}
+
+/* Subtle physical photographic paper edge highlight */
+.identity-photo-frame::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(135deg, rgba(255, 255, 255, .07) 0%, transparent 32%, rgba(0, 0, 0, .24) 100%);
+}
+
+.identity-photo-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    filter: contrast(1.06) saturate(.92);
+    transition: transform .42s cubic-bezier(.16, 1, .3, 1);
+}
+
+.identity-pin-card:hover .identity-photo-frame img,
+.identity-pin-card:focus-visible .identity-photo-frame img {
+    transform: scale(1.04);
+}
+
+/* Real Cutout Pushpins (`pin 1.jpg` red 3D tack + `pin 2.jpg` green needle pin) */
+.identity-pushpin {
+    position: absolute;
+    top: 5px;
+    left: var(--pin-x, 50%);
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    z-index: 8;
+    pointer-events: none;
+}
+
+.identity-pushpin img {
+    position: absolute;
+    display: block;
+    max-width: none;
+    height: auto;
+    pointer-events: none;
+    filter: drop-shadow(2px 5px 6px rgba(0, 0, 0, .78));
+}
+
+.identity-pushpin.is-tack img {
+    width: clamp(22px, 2.5vw, 32px);
+    left: 1px;
+    bottom: -1px;
+}
+
+.identity-pushpin.is-needle img {
+    width: clamp(28px, 3.2vw, 40px);
+    left: -14px;
+    top: -12px;
+}
+
+.identity-pin-card.has-bottom-pin .identity-pushpin {
+    top: auto;
+    bottom: 5px;
+}
+
+/* Thick Matte Deep-Crimson Wool Yarn Overlay (passes OVER photos & props, UNDER hover) */
+.identity-board-yarn {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 6;
+    pointer-events: none;
+    overflow: visible;
+}
+
+.yarn-shadow {
+    fill: none;
+    stroke: rgba(0, 0, 0, .7);
+    stroke-linecap: round;
+}
+
+.yarn-thread {
+    fill: none;
+    stroke: #b51220;
+    stroke-linecap: round;
+    transition: stroke .22s ease;
+}
+
+.yarn-thread.is-extra {
+    stroke: #960f1a;
+    opacity: .84;
+}
+
+.yarn-fiber-light {
+    fill: none;
+    stroke: #f24b59;
+    stroke-linecap: round;
+    opacity: .62;
+    transition: stroke .22s ease, opacity .22s ease;
+}
+
+.yarn-tail {
+    fill: none;
+    stroke: #a6101d;
+    stroke-linecap: round;
+}
+
+.yarn-knot {
+    fill: none;
+    stroke: #9e0d19;
+    stroke-width: 1.65;
+}
+
+.yarn-thread.is-lit {
+    stroke: #db1a2a;
+}
+
+.yarn-fiber-light.is-lit {
+    stroke: #ff737f;
+    opacity: .94;
+}
+
+/* Darkroom Lightbox Modal with Prev/Next Controls */
+.identity-board-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 140;
+    display: grid;
+    place-items: center;
+    padding: 32px 64px;
+    background: rgba(5, 4, 6, .93);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.identity-board-lightbox[hidden] {
+    display: none;
+}
+
+.identity-board-close {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, .24);
+    background: rgba(18, 16, 18, .85);
+    color: #f3efe8;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color .2s ease, color .2s ease;
+}
+
+.identity-board-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(255, 255, 255, .2);
+    background: rgba(18, 16, 18, .82);
+    color: #f3efe8;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color .2s ease, color .2s ease, background-color .2s ease;
+}
+.identity-board-nav.is-prev { left: 20px; }
+.identity-board-nav.is-next { right: 20px; }
+
+.identity-board-close:hover,
+.identity-board-nav:hover {
+    border-color: var(--red-text);
+    color: var(--red-text);
+    background: rgba(34, 14, 18, .92);
+}
+
+.identity-board-modal-figure {
+    margin: 0;
+    max-width: min(84vw, 760px);
+    text-align: center;
+}
+
+.identity-board-modal-figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 78svh;
+    margin: 0 auto;
+    border: 1px solid rgba(255, 255, 255, .18);
+    box-shadow: 0 32px 80px rgba(0, 0, 0, .94);
+}
+
+.identity-editorial.chaos-editorial {
+    padding-top: clamp(56px, 6vw, 88px) !important;
+}
+
+@media (max-width: 767px) {
+    .identity-board-frame {
+        padding: 10px;
+    }
+    .identity-board-canvas {
+        aspect-ratio: 4 / 5.2;
+        min-height: 460px;
+        overflow: hidden;
+    }
+    .prop-newspaper { top: 1%; right: 1%; width: 28%; padding: 6px; }
+    .news-head { font-size: 7px; }
+    .news-body { grid-template-columns: 1fr; }
+    .news-body img { display: none; }
+    .prop-flyer { top: 34%; right: 1%; width: 22%; padding: 4px; }
+    .flyer-stamp { font-size: 8px; }
+    .flyer-sub, .flyer-line, .flyer-small { font-size: 5.5px; }
+    .prop-notebook { bottom: 1%; left: 1%; width: 32%; padding: 10px 7px 7px; transform: rotate(-10deg); }
+    .notebook-title, .notebook-foot { font-size: 6px; }
+    .prop-notebook p { font-size: 6.8px; margin-bottom: 2px; }
+    .prop-card,
+    .prop-clipping,
+    .prop-tape-list,
+    .prop-receipt,
+    .prop-stamp-slip { display: none; }
+    .prop-taped-note { top: 61%; left: 4%; width: 20%; padding: 8px 5px 5px 7px; }
+    .prop-taped-note p { font-size: 6px; }
+    .prop-pass { bottom: 26%; right: 2%; width: 16%; padding: 6px 3px; }
+    .prop-pass strong { font-size: 8px; }
+    .prop-sticky { width: 11%; font-size: 11px; }
+    .sticky-suspects { width: 15%; font-size: 8px; }
+    .sticky-top-r { width: 15%; font-size: 7px; }
+    .prop-kraft { bottom: 2%; left: 56%; width: 22%; font-size: 9px; padding: 8px 4px; }
+    .identity-pin-card {
+        width: var(--nw-m, 22%);
+    }
+    .identity-pin-card.is-polaroid {
+        padding: 4px 4px 10px;
+    }
+    .identity-pin-card.is-center {
+        width: var(--nw-m, 28%);
+    }
+    .identity-pushpin {
+        width: 9px;
+        height: 9px;
+        margin-left: -4.5px;
+    }
+    .identity-board-lightbox {
+        padding: 24px 16px;
+    }
+    .identity-board-nav {
+        top: auto;
+        bottom: 20px;
+        transform: none;
+    }
+}
+
+.identity-quote .pain-quote-mark { margin-top: 0; }
+.identity-quote blockquote { font-style: italic; }
+
+.identity-tracks {
+    position: relative;
+}
+
+.identity-player-label {
+    margin: 64px var(--article-gutter) 0;
+    color: #f1eee8;
+    font: 400 var(--hvl-heading-size) / 1.18 'Viaoda Libre', serif;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.identity-track-player {
+    --cd-width: clamp(300px, 35vw, 560px);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #f1eee8;
+}
+
+.identity-track-backdrop {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    mask-image: linear-gradient(transparent, #000 24%, #000 72%, transparent);
+}
+.identity-track-backdrop video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.14);
+    filter: blur(32px) brightness(.24) saturate(.75);
+}
+
+.identity-cd-carousel {
+    position: relative;
+    overflow-x: auto;
+    margin-inline: calc(0px - var(--article-gutter));
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    cursor: grab;
+    touch-action: pan-x pan-y;
+    user-select: none;
+}
+.identity-cd-carousel::-webkit-scrollbar { display: none; }
+.identity-cd-carousel.is-dragging { cursor: grabbing; scroll-snap-type: none; }
+.identity-cd-progress {
+    width: min(40vw, 480px);
+    height: 2px;
+    margin: 0 auto;
+    background: #ffffff12;
+    overflow: hidden;
+}
+.identity-cd-progress span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--red);
+    transform: scaleX(.25);
+    transform-origin: left;
+}
+.identity-cd-list {
+    display: flex;
+    align-items: start;
+    gap: clamp(24px, 5vw, 80px);
+    width: max-content;
+    list-style: none;
+    margin: 0;
+    padding: 36px max(24px, calc((100vw - var(--cd-width)) / 2)) 32px;
+}
+.identity-cd-list > li { flex: 0 0 var(--cd-width); width: var(--cd-width); scroll-snap-align: center; }
+.identity-cd-select {
+    display: block;
+    width: 100%;
+    border: 0;
+    padding: 0 0 8px;
+    background: transparent;
+    color: inherit;
+    text-align: center;
+    cursor: pointer;
+}
+.identity-cd-select:focus-visible { outline: 2px solid #f1eee8; outline-offset: 6px; }
+.identity-cd-case {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    aspect-ratio: 1.1547;
+    overflow: hidden;
+    border-radius: 3%;
+    background: #050505;
+    box-shadow: 0 22px 36px #0009;
+    transform: perspective(1000px) rotateY(15deg) scale(.86);
+    transition: transform .55s cubic-bezier(.16, 1, .3, 1), opacity .4s ease;
+    opacity: .55;
+}
+.identity-cd-list > li:has([aria-pressed='true']) ~ li .identity-cd-case { transform: perspective(1000px) rotateY(-15deg) scale(.86); }
+.identity-cd-select[aria-pressed='true'] .identity-cd-case { transform: perspective(1000px) rotateY(0deg) scale(1); opacity: 1; }
+.identity-cd-select:hover .identity-cd-case { opacity: 1; }
+.identity-cd-shell {
+    position: absolute;
+    left: -8.99%;
+    top: -17.92%;
+    width: 117.65%;
+    height: 135.85%;
+    max-width: none;
+    pointer-events: none;
+    filter: grayscale(1);
+}
+.identity-cd-disc {
+    position: absolute;
+    left: 10.62%;
+    top: 2.83%;
+    width: 82.52%;
+    height: 95.28%;
+    border-radius: 50%;
+    overflow: hidden;
+    mask-image: radial-gradient(circle closest-side, transparent 29%, #000 30% 99%, transparent 100%);
+}
+.identity-cd-disc img { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(.92); }
+.identity-cd-disc::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 29%, #ffffff24 38%, transparent 48%, #0003 69%, transparent 80%);
+}
+.identity-cd-name { display: block; margin: 28px 0 8px; font-size: clamp(16px, 1.4vw, 22px); line-height: 1.4; font-weight: 700; }
+.identity-cd-artist { display: block; color: #b8b0a7; font-size: 14px; line-height: 1.6; }
+
+.identity-cd-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+.identity-cd-controls button {
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1px solid #ffffff38;
+    background: #101010b3;
+    color: #f1eee8;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+.identity-cd-controls button:hover:enabled { border-color: #b8b0a7; background: #262121; }
+.identity-cd-controls button:focus-visible, .identity-cd-carousel:focus-visible { outline: 2px solid #f1eee8; outline-offset: 4px; }
+.identity-cd-controls .identity-video-play { background: var(--red); border-color: var(--red); color: #fff; }
+.identity-now-playing { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+.identity-track-error { text-align: center; margin: 24px 0 0; color: var(--red-text); }
+
+@media (prefers-reduced-motion: no-preference) {
+    .identity-cd-disc { animation: identity-cd-spin 32s linear infinite; animation-play-state: paused; }
+    .is-playing .identity-cd-select[aria-pressed='true'] .identity-cd-disc { animation-play-state: running; }
+}
+@keyframes identity-cd-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+    .identity-cd-case { transition: none; }
+}
+@media (max-width: 600px) {
+    .identity-track-player { --cd-width: min(76vw, 340px); }
+    .identity-cd-controls { gap: 8px; }
+    .identity-cd-controls button { padding-inline: 12px; }
+}

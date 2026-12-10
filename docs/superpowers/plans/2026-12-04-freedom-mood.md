@@ -1,0 +1,3 @@
+# Freedom: dark to light
+
+Keep the cover, journey, Pain and Chaos dark. During the existing pinned Freedom entrance, dissolve the black background into warm white using scroll progress, then keep all subsequent editorial sections, archive, credits and footer light. The title leaves while the dark background is still legible; photography stays unwashed. Scrolling back restores darkness on the same path. Navigation switches palette to remain readable. Reuse the scroll RAF; one bounded background repaint, no new loop or dependencies. Reduced motion uses a static light Freedom section. Verify scroll boundaries, reverse travel, later-section text and search contrast, desktop/mobile and build.

@@ -1,0 +1,36 @@
+.final-chapters {
+    --ending-ink: #211e1b;
+    --ending-muted: #665c53;
+    --red-text: #a30f20;
+    --freedom-paper: #f3f1ec;
+    color: var(--ending-ink);
+    background: var(--freedom-paper);
+}
+.final-chapters .ending-paper { background: var(--freedom-paper); }
+.freedom-chapter .chapter-scroll { background: var(--freedom-paper); }
+.freedom-chapter .chapter-scroll-title { color: var(--ending-ink); }
+.freedom-chapter .chapter-scroll-title p { color: var(--ending-muted); }
+@media (prefers-reduced-motion: no-preference) {
+    .freedom-chapter .chapter-scroll.is-scroll-enhanced {
+        background: color-mix(in srgb, #f3f1ec calc(var(--freedom-light, 0) * 100%), #080808);
+    }
+    .freedom-chapter .is-scroll-enhanced .chapter-scroll-title { color: #e9e5df; }
+    .freedom-chapter .is-scroll-enhanced .chapter-scroll-title p { color: #bcb5ad; }
+}
+.final-chapters :is(.visual-film p, .archive-intro.ending-copy, .archive-track-list a, .original-interview-credits summary) { color: var(--ending-ink); }
+.final-chapters :is(.archive-track-number, .archive-track-list a > svg) { color: var(--ending-muted); }
+.final-chapters .making-score span { color: #776c62; }
+.final-chapters .visual-archive-index button[aria-pressed='true'] { color: #211e1b; }
+.final-chapters .archive-search > div { background: #e6e1d9; }
+.final-chapters .archive-search :is(input, button) { color: #211e1b; }
+.final-chapters .archive-search input::placeholder { color: #665c53; }
+.final-chapters .ending-link:hover,
+.final-chapters .archive-track-list a:hover { color: #a30f20; }
+.magazine-footer { background: #f3f1ec; color: #211e1b; }
+.magazine-footer a { color: #211e1b; }
+#root [data-mood='light'] nav[aria-label] {
+    background: linear-gradient(#f3f1ecfa, #f3f1ece8 72%, #f3f1ec00);
+}
+#root [data-mood='light'] nav :is(a, summary) { color: #211e1b; }
+#root [data-mood='light'] .chapter-menu-links { background: #f3f1ec; }
+#root [data-mood='light'] nav a[aria-current] { color: #a30f20; }

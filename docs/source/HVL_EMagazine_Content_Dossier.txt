@@ -1,0 +1,557 @@
+E-MAGAZINE  /  CONTENT & LAYOUT DOSSIER
+TRONG VÙNG
+NHIỄU.
+MCK  /  HVL
+ÂM NHẠC  •  BẢN NGÃ  •  HỖN LOẠN  •  TỰ DO
+THE EDITORIAL CONTENT BOOK
+Bản nội dung và layout đề xuất cho ấn phẩm 14 trang
+BẢN LÀM VIỆC  •  28.11.2026
+Tên “TRONG VÙNG NHIỄU” là tên làm việc, có thể thay bằng tên chính thức sau.
+EMAGAZINE PAGE 00  /  HƯỚNG DẪN SỬ DỤNG TÀI LIỆU
+HƯỚNG DẪN SỬ DỤNG TÀI LIỆU
+Quy ước nội dung, độ tin cậy và cách đưa vào Figma
+Tài liệu này là bản nội dung sản xuất cho E-magazine về MCK và album HVL. Cấu trúc được xây dựng từ bài E-magazine phỏng vấn MCK và N0L4B3L trên Kenh14 mà bạn cung cấp, kết hợp tư liệu đối chiếu từ Zing News, Marie Claire, Spotify và trang dự án Antiantiart.
+Quy ước phân biệt nội dung
+Ký hiệu
+Ý nghĩa
+Cách sử dụng
+COPY BIÊN TẬP
+Đoạn văn viết mới để đưa vào E-magazine, tổng hợp từ dữ kiện có nguồn.
+Có thể sử dụng trực tiếp; không đặt trong ngoặc kép và không ghi như lời nhân vật.
+QUOTE NGUYÊN VĂN
+Lời nói được trích đúng từ bài phỏng vấn.
+Giữ nguyên câu chữ, tên người nói, nguồn và ngày đăng.
+GÓC NHÌN BIÊN TẬP
+Cách diễn giải của ấn phẩm về các chương PAIN / CHAOS / FREEDOM.
+Ghi rõ đây là cách đọc của E-magazine, không phải phân chương track chính thức.
+TRACK SELECTION
+Các bài hát được chọn theo chủ đề để minh họa.
+Không mô tả là tracklist chính thức của từng chapter.
+Các điểm cần giữ chính xác
+MCK từng hoạt động trong cộng đồng indie trước khi tham gia Rap Việt; chương trình giúp độ nhận diện của anh tăng mạnh, không phải nơi anh bắt đầu làm nhạc. [S2]
+99% phát hành ngày 02/03/2023, gồm 16 ca khúc. [S3]
+HVL phát hành ngày 17/06/2026, gồm 30 track theo tracklist Spotify được kiểm tra ngày 28/11/2026. [S4]
+Bài Kenh14 ghi nhận một phiên bản HVL 23 bài, quá trình có thêm ý tưởng và vượt 30 bài, sau đó đội ngũ biên tập để chốt 30. Bài cũng nói nhóm bắt đầu từ khung cũ rồi đập đi làm lại từ tháng 6/2024. Không viết giản lược thành “23 bài bị xóa rồi thay bằng 30 bài”. [S1]
+Bài Kenh14 đề cập 19 bài bị gỡ xuống để chỉnh sửa sau khi album đã phát hành. Đây là một diễn biến hậu phát hành, không đồng nghĩa với 19 track bị loại khỏi album hoàn thiện. [S1]
+PAIN – CHAOS – FREEDOM là ba chương được trang dự án Antiantiart xác nhận trong trailer HVL. Các phân tích cảm xúc và nhóm track trong tài liệu này là lựa chọn biên tập. [S5]
+LƯU Ý TRÍCH DẪN
+Các quote nguyên văn được tách riêng và gắn tên người nói. Những đoạn còn lại là nội dung biên tập, không phải lời phát biểu trực tiếp. Không tự đặt câu hỏi–trả lời giả như MCK đã nói.
+EMAGAZINE PAGE 00  /  ĐỊNH HƯỚNG BIÊN TẬP
+ĐỊNH HƯỚNG BIÊN TẬP
+Một nghệ sĩ, nhiều bản ngã, một hành trình đi qua những lựa chọn
+TÊN LÀM VIỆC: TRONG VÙNG NHIỄU
+Ý tưởng trung tâm
+E-magazine nhìn HVL như một cuốn nhật ký âm nhạc và thị giác của Nghiêm Vũ Hoàng Long ở giai đoạn hiện tại. Câu chuyện đi từ những lựa chọn đã đưa MCK đến vị trí hôm nay, qua hành trình tạo dựng N0L4B3L và hoàn thiện album, rồi mở rộng thành ba chương PAIN, CHAOS và FREEDOM.
+Logline
+MỘT CÂU GIỚI THIỆU
+Từ những ngã rẽ của định mệnh đến những bản ngã không ngừng thay đổi, HVL là hành trình MCK nhìn lại chính mình qua âm nhạc, tình yêu, danh tiếng và những người đã đồng hành.
+Cấu trúc ấn phẩm đề xuất — 14 trang
+Trang
+Phần
+Vai trò
+01
+Cover — TRONG VÙNG NHIỄU
+Tạo nhận diện và đặt câu hỏi thị giác.
+02
+Định mệnh & những lựa chọn
+Mở chủ đề bằng câu hỏi về lựa chọn và số phận.
+03
+MCK — The Artist
+Giới thiệu Nghiêm Vũ Hoàng Long và con đường âm nhạc.
+04
+The Evolution
+Timeline: Early Years / 99% / The Transition / HVL.
+05
+HVL — The Album
+Giới thiệu album như cuốn nhật ký 30 track.
+06
+N0L4B3L — The Collective
+Những người cùng xây dựng dự án.
+07
+Chapter 01 — PAIN
+Tình yêu, tiếc nuối, nhìn lại và buông bỏ.
+08
+Chapter 02 — CHAOS
+Rap game, bản ngã, áp lực và những va chạm.
+09
+Chapter 03 — FREEDOM
+Tự tại, tháo bỏ xiềng xích và trở về với bản thân.
+10
+The Making of HVL
+Ba năm làm album, bản 23 bài, chỉnh sửa và chốt 30 track.
+11
+The Visual World
+Mixed-media, photography, 3D, sculpture, trailer 360°.
+12
+Sound & Collaborations
+Producer, nhạc cụ, khách mời và những câu chuyện làm nhạc.
+13
+Track Archive
+Danh sách 30 ca khúc theo metadata Spotify hiện tại.
+14
+Closing & Credits
+Khép lại hành trình và ghi nguồn / credit.
+Art direction tổng thể
+Anti-art / experimental nhưng vẫn giữ khả năng đọc. Đỏ HVL, đen than, trắng ngà và xám bê tông là bảng màu chủ đạo. Dùng typography mạnh, ảnh chân dung và collage, broken grid có kiểm soát. Nội dung dài cần một cột chữ ổn định; các trang chapter được phép tràn ảnh và phá lưới.
+EMAGAZINE PAGE 01  /  COVER — TRONG VÙNG NHIỄU
+COVER — TRONG VÙNG NHIỄU
+Frame gợi ý: 1440 × 900 px | Hero full-bleed
+Nội dung hiển thị
+MASTHEAD
+TRONG VÙNG NHIỄU
+MCK  /  HVL
+ÂM NHẠC  •  BẢN NGÃ  •  HỖN LOẠN  •  TỰ DO
+E-MAGAZINE / ISSUE 001 / 2026
+Tagline lựa chọn
+Một nghệ sĩ. Nhiều bản ngã. Một hành trình đi tìm chính mình.
+Từ những vết xước đến tự do.
+Đọc HVL như một cuốn nhật ký mở.
+Layout / Art direction
+Dùng ảnh MCK hoặc key visual HVL làm nền toàn màn hình; chọn ảnh có chủ thể rõ và khoảng trống để đặt chữ.
+Masthead có thể bị crop nhẹ hoặc chồng lên nhân vật; không để chữ che hoàn toàn gương mặt.
+Đỏ dùng cho một điểm nhấn lớn (HVL / NHIỄU), trắng ngà cho thông tin phụ; phủ lớp tối mỏng nếu ảnh quá nhiều chi tiết.
+Credit bìa: ghi tên E-magazine, issue, người thực hiện và nguồn ảnh ở chân trang.
+ẢNH CẦN CHUẨN BỊ
+01 ảnh hero chính thức từ artwork / trailer HVL; 01 ảnh chân dung MCK có quyền sử dụng; logo hoặc tên dự án nếu được cung cấp.
+EMAGAZINE PAGE 02  /  ĐỊNH MỆNH & NHỮNG LỰA CHỌN
+ĐỊNH MỆNH & NHỮNG LỰA CHỌN
+Opening essay | Gợi ý 1440 × 1000 px
+Headline
+MAIN HEADLINE
+MỘT HÒN ĐÁ, MỘT QUỸ ĐẠO, VÀ NHỮNG LỰA CHỌN.
+Copy biên tập — dùng trực tiếp
+Một hòn đá rơi xuống mặt hồ có thể đi theo quỹ đạo do lực ném và những tác động bên ngoài quyết định. Nhưng nếu hòn đá có ý thức, liệu nó có nghĩ mình đang tự chọn điểm đến? Từ hình ảnh triết học ấy, bài phỏng vấn Kenh14 đặt ra một câu hỏi: con người thực sự tự do lựa chọn cuộc đời mình, hay chỉ đang đi theo những nguyên nhân đã tạo nên mình?
+Câu hỏi ấy trở nên gần gũi khi nhìn vào hành trình của MCK. Một lần trở về Việt Nam, một lần tham gia Rap Việt, những cuộc gặp tình cờ và những người bạn xuất hiện đúng lúc đã đưa Long đến với HVL. Nhưng chính cách anh đối diện với những biến cố, tiếp tục làm nhạc và chọn người đồng hành mới tạo nên hình hài của hành trình ấy.
+HVL vì thế không chỉ là kết quả của một quỹ đạo có sẵn. Đó còn là câu chuyện về nội lực, những lựa chọn và cách một người nghệ sĩ đi tiếp giữa những biến số mà mình không thể kiểm soát.
+Quote / trích dẫn
+Không dùng đoạn mở đầu của người viết Kenh14 như lời của MCK. Đây là luận đề do tác giả bài phỏng vấn xây dựng dựa trên hình ảnh hòn đá của Spinoza.
+Layout gợi ý
+Mở trang bằng ảnh mặt hồ / hòn đá / gợn nước hoặc một hình ảnh tượng trưng; đặt headline lệch trục.
+Bên dưới chia hai cột: cột hẹp cho câu hỏi “Tự do hay định mệnh?”, cột rộng cho đoạn mở đầu.
+Có thể dùng đường quỹ đạo, vòng tròn đồng tâm hoặc sơ đồ lực như chi tiết đồ họa; tránh biến thành infographic khoa học.
+Trang này làm nhịp chậm trước khi chuyển sang chân dung MCK.
+EMAGAZINE PAGE 03  /  MCK — THE ARTIST
+MCK — THE ARTIST
+Nghiêm Vũ Hoàng Long / Nger / RPT MCK
+Headline
+MAIN HEADLINE
+MCK — HƠN CẢ MỘT NGHỆ DANH
+Copy biên tập — dùng trực tiếp
+Nghiêm Vũ Hoàng Long, được biết đến với nghệ danh MCK và nickname Nger, tìm đến rap vào cuối năm 2018, khi 19 tuổi. Trước Rap Việt, anh đã hoạt động trong cộng đồng indie và có những sản phẩm riêng. Rap Việt mùa đầu tiên năm 2020 đưa tên tuổi MCK đến gần hơn với đông đảo khán giả, nhưng không phải điểm khởi đầu của hành trình âm nhạc.
+Trong cuộc trò chuyện với Zing năm 2021, MCK nói về mong muốn thử nghiệm, làm điều mình tin là đúng và không sáng tạo chỉ để chiều theo kỳ vọng của khán giả. Những năm sau đó, âm nhạc của anh tiếp tục dịch chuyển qua nhiều chủ đề và màu sắc, từ rap melody đến những thử nghiệm gai góc hơn.
+Phía sau nghệ danh MCK là Nghiêm Vũ Hoàng Long — một con người có những trải nghiệm riêng, những thay đổi và những câu hỏi chưa ngừng tiếp diễn. HVL là dịp để nhìn lại con người ấy ở thời điểm hiện tại.
+Quote nguyên văn — MCK
+MCK / ZING NEWS — 10.03.2021
+“Tôi viết nhạc vì tôi thất tình, sau đó tôi chơi rap để tán gái.”
+MCK · Phỏng vấn Zing News, 10/03/2021 [S2]
+Layout / hình ảnh
+Ảnh chân dung MCK chiếm 5–6 cột; phần tiểu sử đặt bên cạnh thành một cột chữ hẹp.
+Dùng “MCK” như một chữ display lớn phía sau ảnh; “Nghiêm Vũ Hoàng Long” đặt nhỏ hơn như định danh cá nhân.
+Chèn quote từ Zing thành một khối tách biệt; không tự ý sửa câu chữ hoặc lược phần khiến ý nghĩa thay đổi.
+EMAGAZINE PAGE 04  /  THE EVOLUTION
+THE EVOLUTION
+From Nger to MCK — hành trình định hình một bản sắc
+Intro
+Hành trình của MCK không bắt đầu từ một sân khấu truyền hình. Từ những ngày đầu thử sức với rap, qua cộng đồng indie, Rap Việt và album 99%, đến quá trình làm HVL cùng N0L4B3L, mỗi giai đoạn mở ra một cách nhìn mới về âm nhạc và con người phía sau nghệ danh.
+Giai đoạn
+Mốc
+Nội dung timeline
+01 / EARLY YEARS
+Cuối 2018 – 2020
+MCK bắt đầu tìm đến rap ở tuổi 19; hoạt động trong cộng đồng indie trước khi tham gia Rap Việt mùa đầu tiên năm 2020. [S2]
+02 / 99%
+02.03.2023
+Album 99% phát hành với 16 ca khúc, đánh dấu một cột mốc album phòng thu đầu tay. [S3]
+03 / THE TRANSITION
+2023 – 2024
+Ý tưởng N0L4B3L hình thành từ giai đoạn làm việc với Trung Bảo; đội ngũ dần được kết nối. Quá trình làm lại khung HVL bắt đầu từ tháng 6/2024. [S1]
+04 / HVL
+17.06.2026
+HVL phát hành với 30 track; MCK cùng N0L4B3L và các cộng sự phát triển phần âm nhạc và thế giới thị giác. [S1][S4][S5]
+Copy mở timeline
+Từ Nger đến MCK, từ một nghệ sĩ indie đến một album được xây dựng như một thế giới nhiều lớp: sự thay đổi không chỉ nằm ở quy mô sản phẩm, mà còn ở những người đồng hành, cách tổ chức sáng tạo và cách Long nhìn lại bản thân.
+Layout / Art direction
+Dùng timeline ngang 4 mốc. Mỗi mốc có 01 ảnh tư liệu, 01 dòng headline và đoạn mô tả tối đa 35–45 từ.
+Early Years: ảnh tư liệu indie / Nger; 99%: artwork chính thức album; The Transition: ảnh studio / cộng sự / demo; HVL: key visual album.
+Không gán một ngày cụ thể cho các sự kiện nếu nguồn chỉ cho biết khoảng thời gian.
+EMAGAZINE PAGE 05  /  HVL — THE ALBUM
+HVL — THE ALBUM
+30 tracks / 17 June 2026 / RPT MCK
+Headline
+MAIN HEADLINE
+HVL — CUỐN NHẬT KÝ CỦA MỘT GIAI ĐOẠN
+Copy biên tập — dùng trực tiếp
+Phát hành ngày 17/06/2026, HVL là album phòng thu thứ hai của MCK, gồm 30 ca khúc. Album được hình dung như một cuốn nhật ký tuổi trẻ, ghi lại những mảnh cảm xúc riêng tư của một người đang sống giữa tình yêu, giận dữ, kiêu hãnh, danh tiếng và những lần vấp ngã.
+Trong bài phỏng vấn Kenh14, MCK mô tả HVL như bản ghi lại con người anh ở giai đoạn hiện tại. Những trải nghiệm không được sắp xếp thành một câu chuyện tuyến tính đơn giản; chúng tồn tại như các mảnh ký ức, có lúc gai góc, có lúc mềm mại, có lúc đối lập nhau.
+HVL cũng là kết quả của một tập thể sáng tạo được MCK khởi xướng: N0L4B3L. Âm nhạc, hình ảnh, photography, mixed-media và các thử nghiệm tạo hình cùng góp phần mở rộng album thành một thế giới có nhiều lối tiếp cận.
+Quote nguyên văn — MCK
+MCK / KENH14 SPECIAL INTERVIEW — 09.10.2026
+“Album này đã nói hết về con người tôi ở giai đoạn hiện tại.”
+MCK · Kenh14, Side A — “Định mệnh & những lựa chọn” [S1]
+Thông tin nhanh
+Thông tin
+Dữ liệu
+Nghệ sĩ
+RPT MCK / Nghiêm Vũ Hoàng Long
+Album
+HVL
+Phát hành
+17/06/2026
+Tracklist hiện tại
+30 ca khúc; thời lượng khoảng 1 giờ 31 phút theo Spotify.
+Label / ℗
+311synd. / MCK, theo metadata album.
+Ba chương trailer
+PAIN / CHAOS / FREEDOM — xác nhận trên trang dự án Antiantiart.
+Layout gợi ý
+Dùng artwork/hero HVL tràn ngang; bên dưới bố trí quote lớn một bên và album facts bên còn lại. Có thể tạo 3 nhãn PAIN / CHAOS / FREEDOM thành ba đường dẫn sang các trang chapter.
+EMAGAZINE PAGE 06  /  N0L4B3L — THE COLLECTIVE
+N0L4B3L — THE COLLECTIVE
+Một tập thể không vận hành theo khuôn mẫu label công nghiệp
+Headline
+MAIN HEADLINE
+NHỮNG NGƯỜI CÙNG KIẾN TẠO HVL
+Copy biên tập — dùng trực tiếp
+N0L4B3L là tập thể sáng tạo do MCK khởi xướng sau khi anh quyết định tự xây dựng hướng đi riêng thay vì gia nhập một label có sẵn. Trong cuộc phỏng vấn Kenh14, MCK kể rằng ý tưởng này hình thành từ thời điểm làm việc với Trung Bảo trong album 99%, rồi dần trở thành nơi những người có cùng tư duy sáng tạo tìm thấy nhau.
+Maiki và fujibynight cùng xây dựng không gian âm thanh; Trà Giang tham gia với piano, phần trình diễn và những đóng góp về cảm xúc; Phương Vũ (Antiantiart) và Trung Bảo (Fustic.) cùng định hình thế giới hình ảnh. Quá trình cộng tác kéo dài ba năm đưa những người ban đầu xa lạ trở thành cộng sự và bạn bè.
+Quote nguyên văn — MCK
+MCK / KENH14 SPECIAL INTERVIEW — 09.10.2026
+“H cũng có nghĩa là Hard.”
+MCK · Kenh14, Side B — phần trò chuyện về tên HVL [S1]
+Các thành viên / vai trò để trình bày
+Tên
+Vai trò / đóng góp được nguồn ghi nhận
+MCK
+Người sáng lập N0L4B3L; viết, sáng tác và trình bày các ca khúc trong HVL. [S1][S6]
+maiki
+Music producer; cùng MCK rà soát demo, xây dựng track và cấu trúc album. [S1][S6]
+fujibynight / Fuji
+Music producer; tham gia định hình âm thanh, trong đó có hướng điện tử mang âm hưởng Việt Nam được nhắc trong cuộc phỏng vấn. [S1][S6]
+Trà Giang
+Piano; tham gia Night in Prague, intro Một Cái Ôm và phần âm thanh liên quan đến Nếu Như Ta Chẳng Còn. [S1][S6]
+Phương Vũ (Antiantiart)
+Creative Director / đạo diễn trailer 360° HVL. [S1][S5]
+Trung Bảo (Fustic.)
+Creative Direction cùng Phương Vũ; branding / visual art và thiết kế. [S1][S6]
+Layout gợi ý
+Dùng ảnh tập thể hoặc studio làm hero; dưới ảnh là 6 profile card không cần đồng kích thước. Phân tầng âm nhạc (MCK, Maiki, Fuji, Trà Giang) và thị giác (Phương Vũ, Trung Bảo) bằng hai nhóm màu hoặc nhãn.
+EMAGAZINE PAGE 07  /  CHAPTER 01 — PAIN
+CHAPTER 01 — PAIN
+LOVE / REGRET / SELF-REFLECTION / LETTING GO
+Hero headline
+TEXT ĐẶT TRỰC TIẾP TRÊN ẢNH
+PAIN.NHỮNG VẾT XƯỚC CỦA TÌNH YÊU.
+Copy biên tập — dùng trực tiếp
+Không phải mọi tổn thương đều biến mất khi một mối quan hệ kết thúc. Có những ký ức vẫn ở lại, những lời chưa kịp nói và những cảm xúc cứ trở về đúng lúc ta tưởng mình đã bước qua.
+Trong HVL, MCK nhìn lại những mảnh vỡ trong tình cảm để soi chiếu vào góc khuất của chính mình. Có người mắc kẹt trong ký ức của một cuộc chia xa; có người biết mối quan hệ đang khiến mình đau nhưng vẫn chưa đủ can đảm rời đi; có người phải học cách nhận lỗi, tha thứ và buông bỏ.
+PAIN mở đầu hành trình bằng những vết xước rất riêng tư. Nhưng đằng sau câu chuyện tình yêu là một câu hỏi rộng hơn: sau những điều đã xảy ra, ta còn có thể nhìn lại chính mình bằng sự bao dung hay không?
+Các lát cắt / track selection
+Track
+Góc khai thác có nguồn
+Nếu Như Ta Chẳng Còn (feat. A$AP Ướt Mi)
+Một câu chuyện chia xa giàu tính điện ảnh; ký ức đứng yên trong khi thời gian vẫn trôi. [S7]
+Anh Không Muốn Nó Dễ Dàng
+Một người muốn yêu nghiêm túc nhưng mắc kẹt trong mối quan hệ mập mờ. [S7]
+Nguyễn Văn Mười
+Sự tự trách vì vô tâm trong quá khứ; nhìn lại một mối tình đã xa. [S7]
+Một Cái Ôm
+Cuộc đối thoại giữa MCK và Nghiêm Vũ Hoàng Long — người nghệ sĩ gặp lại cậu bé từng bắt đầu làm nhạc. [S7]
+Liệm / LIEM
+Học cách bước đi, giữ lòng tự trọng và buông bỏ. Tên hiển thị có thể khác giữa bài viết và metadata streaming hiện tại. [S7][S4]
+Pull quote / câu dẫn biên tập
+QUOTE BIÊN TẬP — KHÔNG PHẢI LỜI BÀI HÁT
+Đôi khi, điều khó buông bỏ nhất không phải một người, mà là phiên bản của chính mình trong mối quan hệ ấy.
+Layout / Art direction
+Hero full-bleed 1440 × 620 px; headline PAIN nằm trực tiếp trên ảnh, căn về một góc có khoảng tối.
+Phần nội dung bên dưới dùng nền trắng ngà, một cột body 560–600 px; pull quote đặt lệch sang cột còn lại.
+Dùng ảnh chân dung crop gần, sắc độ trầm, ít màu đỏ hơn CHAOS; tránh dùng hình ảnh bạo lực hoặc quá literal.
+EMAGAZINE PAGE 08  /  CHAPTER 02 — CHAOS
+CHAPTER 02 — CHAOS
+IDENTITY / PRESSURE / CONFLICT / RECONSTRUCTION
+Hero headline
+TEXT ĐẶT TRỰC TIẾP TRÊN ẢNH
+CHAOS.KHI NHỮNG BẢN NGÃ VA CHẠM.
+Copy biên tập — dùng trực tiếp
+HVL không chỉ ghi lại những lát cắt nội tâm. Album còn đi vào những va chạm trong rap game, danh tiếng và quá trình trưởng thành của một nghệ sĩ đứng giữa hào quang lẫn áp lực. Khi những trạng thái đối lập cùng xuất hiện, cái tôi không còn là một hình ảnh đơn nhất.
+CHAOS là cách E-magazine đọc phần năng lượng gai góc ấy: những bản ngã va vào nhau, những mối quan hệ cạn tình, sự tự tin, lòng đố kỵ, tinh thần underground và những thử nghiệm không chịu đứng yên trong một khuôn mẫu. Hỗn loạn ở đây không chỉ là mất kiểm soát; nó còn là quá trình phá vỡ cấu trúc cũ để một hình dạng mới có thể xuất hiện.
+Track selection — 4 bài gợi ý
+Track
+Góc khai thác
+Wtf Bby I’m Lit
+Một lát cắt ngông nghênh, bất cần trong tổng thể HVL. [S7]
+Huh (feat. RPT Orijinn & THANHDRAW)
+Năng lượng tự tin, đối đáp và tinh thần bất cần. [S7]
+Không Cần Lo Cho Tao
+Một lựa chọn khác trong nhóm track mang sắc thái ngông nghênh, tự chủ. [S7]
+Envy (feat. THANHDRAW)
+Nhịp nhanh, bass căng; nói về sự ghen tị và những mối quan hệ đã cạn tình. [S7]
+Thông tin phỏng vấn để đưa vào sidebar
+Trong Side B, Maiki kể rằng nhóm liên tục nghe lại, chỉnh sửa và thảo luận cấu trúc album: điểm mở đầu, sự chuyển biến, nơi mạch cảm xúc bị “gãy” và những ca khúc không phù hợp với tổng thể. Đây là tư liệu thực tế để nói về sự hỗn loạn trong quá trình sáng tạo, không chỉ ở nội dung âm nhạc. [S1]
+Layout / Art direction
+Dùng broken grid và collage bất đối xứng: một ảnh lớn, vài ảnh crop nhỏ, chữ phủ chồng; cho ảnh vượt khỏi Grid 12 cột.
+Hero đỏ/đen hoặc ảnh nhóm nhân vật lặp lại; headline 160–220 px, có thể crop khỏi khung nhưng không che nội dung cần đọc.
+Một khu vực dành riêng cho track selection và sidebar “album revision / nhiều lần chỉnh sửa”.
+EMAGAZINE PAGE 09  /  CHAPTER 03 — FREEDOM
+CHAPTER 03 — FREEDOM
+RELEASE / SELF-ACCEPTANCE / RETURN
+Hero headline
+TEXT ĐẶT TRỰC TIẾP TRÊN ẢNH
+FREEDOM.KHI TA ĐƯỢC SỐNG THẬT VỚI MÌNH.
+Copy biên tập — dùng trực tiếp
+Sau những vết xước và va chạm, tự do không nhất thiết là thoát khỏi mọi ràng buộc. Đôi khi, đó là khả năng nhìn nhận điều đã xảy ra, chấp nhận trách nhiệm và lựa chọn cách mình sẽ bước tiếp.
+Trong bài phỏng vấn Kenh14, hành trình của Long được đặt trong câu hỏi về định mệnh và nội lực: ta không thể kiểm soát mọi biến số, nhưng vẫn có thể lựa chọn cách đi qua chúng. Ở một lát cắt khác, MCK kể về niềm vui khi đứng trên sân khấu và tận hưởng những ký ức mà hành trình làm HVL mang lại. [S1]
+FREEDOM khép lại ba chương bằng cảm giác tháo bỏ những xiềng xích cũ để tận hưởng vẻ đẹp của cuộc sống. Đây là cách E-magazine diễn giải tinh thần kết thúc: không phải một lời tuyên bố rằng mọi vấn đề đã biến mất, mà là sự bình thản hơn khi đối diện với con người mình.
+Track selection — hướng khai thác
+Track
+Góc khai thác
+Thịt Lợn
+Track kết album; Marie Claire đọc đây như lời kết dành cho Hoàng Long, gắn với năng lượng giải thoát và sự trở về với Hà Nội, gia đình. [S7]
+Cảm Ơn
+Một trong những lát cắt nội tâm được Marie Claire nhắc đến khi mô tả album như cuộn băng ký ức nhiều trạng thái. [S7]
+Một Cái Ôm
+Có thể được nhắc lại như điểm nối giữa PAIN và FREEDOM: cuộc đối thoại với cậu bé Nghiêm Vũ Hoàng Long. [S7]
+Quote / câu kết
+PULL QUOTE — BIÊN TẬP
+Giữa những điều không thể lựa chọn, vẫn còn cách ta lựa chọn để bước tiếp.
+Layout / Art direction
+Giảm mật độ hình ảnh sau CHAOS; dùng một ảnh hero có khoảng trống lớn và chủ thể đơn độc.
+Nền trắng ngà hoặc xám sáng, chữ đen, đỏ chỉ còn một điểm nhấn.
+Kết trang bằng một dải chữ FREEDOM hoặc một khung hình mở, tạo nhịp thở trước phần kết.
+EMAGAZINE PAGE 10  /  THE MAKING OF HVL
+THE MAKING OF HVL
+Ba năm làm album / từ khung cũ đến 30 track
+Headline
+MAIN HEADLINE
+23 → 30: MỘT ALBUM ĐƯỢC XÂY LẠI.
+Copy biên tập — dùng trực tiếp
+HVL không đi đến hình hài cuối cùng chỉ bằng một đường thẳng. Trong cuộc phỏng vấn Kenh14, MCK kể rằng từng có một phiên bản 23 bài; trong quá trình làm, nhóm tiếp tục trau dồi, thử nghiệm và có thêm ý tưởng, khiến số lượng bài vượt quá 30 trước khi được biên tập lại.
+MCK cho biết nhóm bắt đầu từ một khung dự án cũ, sau đó đập đi làm lại từ đầu từ tháng 6/2024. Maiki mô tả quá trình nghe lại demo, xác định điểm khởi đầu, đường phát triển và những chỗ mạch album bị “gãy”. Nhiều vòng chỉnh sửa được thực hiện để 30 ca khúc tạo thành một tổng thể có flow và cảm xúc.
+Sau khi album phát hành, bài Kenh14 cũng nhắc đến việc 19 ca khúc được gỡ xuống để chỉnh sửa. Đây là phần hậu kỳ sau phát hành, cần phân biệt với quá trình chọn lọc 30 track trước khi album ra mắt. [S1]
+Infographic / các mốc
+Mốc
+Thông tin
+Cách thể hiện
+23
+Một phiên bản album ban đầu được MCK nhắc đến.
+Số lớn màu xám, có dấu chỉnh sửa; không gắn nhãn “23 track bị xóa”.
+06/2024
+Bắt đầu làm lại từ một khung cũ.
+Mốc thời gian màu đỏ; ảnh studio / demo / ghi chú.
+30
+Album phát hành với 30 ca khúc sau nhiều vòng chọn lọc.
+Số lớn màu đỏ, typography sạch hơn; đường dẫn sang track archive.
+19
+Số ca khúc được bài Kenh14 nói đã gỡ xuống để chỉnh sửa sau phát hành.
+Đặt trong chú thích hậu phát hành, không gộp thành số track bị loại.
+Layout / Art direction
+Thiết kế như một bản thảo bị sửa: 23 / revisions / 30; dùng vết gạch, ghi chú, layer giấy và hình ảnh studio.
+Tách 19 thành một chú thích nhỏ “post-release revisions” để tránh nhầm với số bài của bản phát hành.
+Có thể chèn một timeline 3 năm và một quote ngắn về mục đích làm album, nhưng chỉ dùng nguyên văn nếu đã đối chiếu lại câu chữ.
+EMAGAZINE PAGE 11  /  THE VISUAL WORLD
+THE VISUAL WORLD
+Photography / mixed-media / 3D / sculpture / 360°
+Headline
+MAIN HEADLINE
+KHÔNG CHỈ MỘT TẤM COVER.
+Copy biên tập — dùng trực tiếp
+HVL được mở rộng thành một thế giới thị giác thay vì dừng ở một tấm bìa album. Trong cuộc trò chuyện Kenh14, Trung Bảo và Phương Vũ kể về quá trình kết hợp nhiều chất liệu: ảnh chụp, mixed-media, dựng 3D, tạo hình sculpture rồi đưa trở lại thành chất liệu hình ảnh.
+Nhóm sáng tạo chia sẻ đã làm khoảng 40–50 artwork và phải tiếp tục chọn lọc để tổng thể không bị quá tải, nhất là khi tính cả các MV. Những tượng điêu khắc gương mặt MCK, tư liệu chụp từ studio và các thử nghiệm vật thể cho thấy hình ảnh HVL được tích lũy, biến đổi và tái sử dụng trong thời gian dài. [S1]
+Ở trailer 360°, Antiantiart phát triển cách kể chuyện như một “open world”: người xem tự xoay góc nhìn, tìm chi tiết và ghép lại những câu chuyện nằm trong cùng một không gian. Trailer được quay trên iPhone 17 Pro và được giới thiệu như một trải nghiệm nhiều lớp, không tuyến tính. [S5]
+Các yếu tố thị giác để phân tích
+Yếu tố
+Câu hỏi phân tích
+Visual cần thu thập
+Nhân vật / bản thể
+Ai xuất hiện? Một hay nhiều phiên bản?
+Ảnh MCK, tượng đầu / full-body sculpture, nhân vật lặp.
+Không gian
+Thế giới HVL được dựng như thế nào?
+Bối cảnh, set design, kiến trúc, đạo cụ.
+Chất liệu
+Ảnh, 3D và vật thể kết hợp ra sao?
+Ảnh hậu trường, bản dựng 3D, sculpture, mixed-media.
+Góc nhìn
+Người xem khám phá câu chuyện như thế nào?
+Still từ trailer 360°, camera view, chi tiết ẩn.
+Layout / Art direction
+Dựng trang như một visual archive: một ảnh lớn, dải contact sheet 4–6 khung, chú thích ngắn và vài crop chi tiết. Có thể dùng broken grid nhưng giữ số ảnh vừa đủ để người đọc thực sự quan sát được từng chất liệu.
+EMAGAZINE PAGE 12  /  SOUND & COLLABORATIONS
+SOUND & COLLABORATIONS
+Những cuộc gặp gỡ tạo nên chất âm HVL
+Headline
+MAIN HEADLINE
+MỘT ALBUM, NHIỀU NGƯỜI CÙNG LÊN TIẾNG.
+Các câu chuyện có thật để đưa vào trang
+Câu chuyện
+Thông tin có trong cuộc phỏng vấn
+Cách dựng nội dung
+Night in Prague
+Trà Giang tham gia phần piano; cô kể ban đầu phải nghe và hiểu cách MCK xử lý nhịp phức tạp rồi mới đánh theo. [S1]
+Ảnh piano / studio; đặt tên bài lớn và chú thích về nhạc cụ.
+Một Cái Ôm
+Maiki gửi phần intro để Trà Giang nối thêm; đây là một trong những phần cô tham gia sau Night in Prague. [S1]
+Dùng waveform / bản nhạc / chi tiết phím đàn.
+Nếu Như Ta Chẳng Còn
+Nhóm dựng câu cú trước; Trà Giang mời các nghệ sĩ trong Cam Philharmonic tham gia phần solo strings. [S1]
+Ảnh violin / cello; sơ đồ MCK – A$AP Ướt Mi – Cam Philharmonic.
+Slippery
+Maiki kể Tùng Dương bị thuyết phục bởi riff đầu tiên; MCK nghe lại album của Tùng Dương rồi quyết định viết theo cách của mình. [S1]
+Đặt hai chân dung / hai thế hệ cạnh nhau; nhấn vào cú va chạm phong cách.
+Âm hưởng Việt Nam
+Fuji và Trà Giang mở nhạc mang hơi hướng Việt Nam; MCK nhắc đến Trên đỉnh Phù Vân của Phó Đức Phương như một ký ức từ nhỏ. [S1]
+Tạo một dải audio reference / note về ảnh hưởng âm nhạc.
+Copy biên tập — dùng trực tiếp
+Âm thanh của HVL được tạo nên từ những cuộc trao đổi và thử nghiệm giữa các cá tính khác nhau. Maiki và Fuji phát triển nền sản xuất; Trà Giang đưa piano, phần trình diễn và những nhạc cụ sống vào một số ca khúc; các khách mời như A$AP Ướt Mi, Tage, Obito, THANHDRAW, RPT Orijinn và Tùng Dương mở rộng màu sắc của album.
+Những cuộc gặp gỡ này không chỉ thêm tên vào danh sách cộng tác. Chúng tạo ra những cách phản hồi khác nhau với bản demo, cách một đoạn nhạc được nối dài, một bản phối được thay đổi hoặc một lựa chọn tưởng nhỏ trở thành điểm nhấn của toàn bộ ca khúc.
+Layout gợi ý
+Dựng dạng editorial case study: 4–5 module nhỏ, mỗi module có ảnh, tên track, người tham gia và 40–60 từ kể hậu trường. Có thể dùng màu xám ấm và trắng ngà để giảm nhịp sau các trang chapter.
+EMAGAZINE PAGE 13  /  TRACK ARCHIVE — 30 TRACKS
+TRACK ARCHIVE — 30 TRACKS
+Danh sách theo metadata Spotify được kiểm tra ngày 28/11/2026
+Dùng danh sách dưới đây cho trang track archive. Giữ nguyên tên track theo cách hiển thị trên Spotify tại thời điểm kiểm tra; một số tên có thể khác cách viết trong bài báo hoặc trong giai đoạn chỉnh sửa sau phát hành. [S4]
+#
+TRACK
+#
+TRACK
+01
+Elegie
+02
+IDK
+03
+Wtf Bby I’m Lit
+04
+Anh Không Muốn Nó Dễ Dàng
+05
+Baby (feat. marzuz)
+06
+YAGA
+07
+Mắt Môi Tay Chân (feat. Tage)
+08
+Đao Của Anh Vừa
+09
+Là Gì Của Nhau
+10
+Night In Prague
+11
+Một Cái Ôm
+12
+LIEM
+13
+Nếu Như Ta Chẳng Còn (feat. A$AP Ướt Mi)
+14
+Ai Mới Là Kẻ Xấu Xa
+15
+Slippery (feat. Tùng Dương)
+16
+Intenpol
+17
+Tây Thi
+18
+H & H
+19
+Dưa Chua
+20
+Xa Xôi (feat. Obito)
+21
+Che Phủ
+22
+Oanh M = Thuoc
+23
+Ghet Xog Lai Thik
+24
+Nhìn Kẻ Thù Của Tao
+25
+Envy (feat. THANHDRAW)
+26
+Cảm Ơn
+27
+Không Cần Lo Cho Tao
+28
+Huh (feat. RPT Orijinn & THANHDRAW)
+29
+Nguyễn Văn Mười
+30
+Thịt Lợn
+Cách thiết kế
+Chia danh sách thành 3 cột, mỗi cột 10 track; số thứ tự dùng display font, title dùng sans-serif dễ đọc.
+Có thể highlight những ca khúc xuất hiện trong bài viết phân tích hoặc các chapter selection, nhưng thêm nhãn “editorial pick”.
+Không tự ghi track thuộc PAIN / CHAOS / FREEDOM như phân loại chính thức của nghệ sĩ.
+EMAGAZINE PAGE 14  /  CLOSING — THE STORY REMAINS
+CLOSING — THE STORY REMAINS
+Back cover / Editorial credits / References
+Back cover copy
+CLOSING LINE
+MỘT HÀNH TRÌNH KHÔNG KẾT THÚC Ở 30 CA KHÚC.NÓ TIẾP TỤC TRONG CÁCH TA NHÌN LẠI CHÍNH MÌNH.
+HVL khép lại như một cuộn băng ký ức, nhưng những câu chuyện bên trong không dừng lại ở thời điểm phát hành. Mỗi người nghe có thể tìm thấy một lát cắt khác nhau: một mối quan hệ đã qua, một bản ngã từng bị bỏ quên, một người bạn đã đồng hành hoặc một lựa chọn khiến mình trở thành con người hiện tại.
+Credit cần ghi trong E-magazine
+Credit tác phẩm gốc cần phân biệt với credit của E-magazine. Không ghi tên ê-kíp Kenh14 hoặc Antiantiart như người thực hiện ấn phẩm của bạn; chỉ ghi họ trong phần nguồn tư liệu / credit của nội dung và hình ảnh tương ứng.
+Hạng mục
+Credit / thông tin từ nguồn
+Kenh14 original E-magazine
+Theo Thanh Niên Việt; Credit article: Diệp Nguyễn; Photo / Art Direction: Tuan FR; Styling (Maiki & Fuji): Fluo Nguyễn; Design / Interactive: Vô Hình, Humi; Video: KingPro Scroll. [S1]
+HVL album
+Written, composed & performed: MCK; Music Production: maiki & fujibynight; Creative Direction: Trung Bảo (Fustic.) × Phương Vũ (Antiantiart). [S6]
+HVL trailer 360°
+Director: Phương Vũ (Antiantiart); production house: Antiantiart; Director of Photography: Kelvin Chew Wei Zhong; Starring: MCK. [S5]
+Visual artwork
+Official album credits list Fustic. × Antiantiart, branding, visual art, photography concept, graphic design and sculpture roles. Use the official credits page for full names and spellings. [S6]
+EMAGAZINE PAGE 00  /  NGUỒN TƯ LIỆU & ĐỐI CHIẾU
+NGUỒN TƯ LIỆU & ĐỐI CHIẾU
+Danh sách nguồn dùng để viết nội dung và kiểm tra dữ kiện
+[S1]  MCK và N0 L4B3L: Các anh Carti, Kanye, Kendrick rất khủng, nhưng bọn em sẽ cố gắng để ăn được các anh
+Kenh14 / E-magazine Special Interview · 09/10/2026 · Mở nguồn
+Dùng cho: Nguồn chính của dự án: Side A MCK; Side B N0L4B3L; định mệnh, hành trình, quy trình làm album và các cộng sự.
+[S2]  MCK: “Tôi muốn giỏi hơn JustaTee”
+Zing News / Znews · 10/03/2021 · Mở nguồn
+Dùng cho: Mốc bắt đầu rap cuối 2018, hoạt động indie trước Rap Việt, quan điểm sáng tạo và phát ngôn nguyên văn được trích trong tài liệu.
+[S3]  99% — RPT MCK
+Spotify · Album phát hành 02/03/2023 · Mở nguồn
+Dùng cho: Xác nhận 99% gồm 16 ca khúc và ngày phát hành.
+[S4]  HVL — RPT MCK
+Spotify · Kiểm tra metadata ngày 28/11/2026 · Mở nguồn
+Dùng cho: Xác nhận tracklist hiện tại 30 ca khúc; dùng để điền trang Track Archive.
+[S5]  HVL — 360° Album Trailer
+Antiantiart — project page · 2026 · Mở nguồn
+Dùng cho: Xác nhận ba chương PAIN / CHAOS / FREEDOM, trailer 360° iPhone 17 Pro, mô tả open-world và credit trailer.
+[S6]  Nguyễn Văn Mười — Official Audio / HVL Album Credits
+MCK // Nger — YouTube Official Artist Channel · 17/06/2026 · Mở nguồn
+Dùng cho: Thông tin album, music production, featuring artists, audio production và artwork production credits.
+[S7]  HVL của MCK: Cuộn băng tua lại những vết xước, cuộc tình và hành trình đi tìm Nghiêm Vũ Hoàng Long
+Marie Claire Vietnam · 19/06/2026 · Mở nguồn
+Dùng cho: Phân tích track: PAIN / chuyện tình cảm / buông bỏ; CHAOS / rap game / bản lĩnh; cảm xúc và các bài hát nổi bật.
+Ghi chú sử dụng nguồn và ảnh
+Bài Kenh14 là nguồn phỏng vấn trọng tâm do bạn chỉ định. Khi dùng lời trích, giữ nguyên nội dung và attribution; phần copy trong tài liệu này là biên tập lại, không thay thế bài phỏng vấn gốc.
+Ảnh từ Kenh14, Antiantiart, artwork HVL, MV và nền tảng streaming cần được kiểm tra quyền sử dụng, yêu cầu xin phép và ghi credit trước khi xuất bản.
+Tracklist trong tài liệu theo Spotify tại thời điểm 28/11/2026. Nếu album cập nhật metadata sau ngày này, đối chiếu lại trước khi xuất bản.
+PAIN / CHAOS / FREEDOM là ba chapter chính thức của trailer; các nhóm track theo từng chapter trong tài liệu chỉ là lựa chọn biên tập dựa trên hướng phân tích, không phải track order chính thức do MCK công bố.
+EMAGAZINE PAGE 00  /  CHECKLIST SẢN XUẤT
+CHECKLIST SẢN XUẤT
+Dùng khi chuyển nội dung sang Figma
+Figma setup
+Hạng mục
+Thiết lập đề xuất
+Desktop frame
+1440 px rộng; chiều cao tùy nội dung từng trang.
+Layout grid
+12 columns / Center / 60 px column / 24 px gutter / content area 984 px.
+Outer space
+Vùng nội dung grid cân giữa; không bắt buộc ảnh full-bleed phải nằm trong grid.
+Color palette
+HVL Red #B41420 / Black #111111 / Off-white #E8E5DF / Concrete #77736F.
+Typography
+Anton cho display; Inter cho body; Cormorant Garamond cho quote.
+Body text
+16–18 px; line-height 1.45–1.6 trên web.
+Caption
+11–13 px; ghi tên nguồn ảnh / nhân vật / năm.
+Checklist trước khi xuất bản
+☐ Tên E-magazine đã được chốt; “TRONG VÙNG NHIỄU” hiện chỉ là tên làm việc.
+☐ Tất cả quote đã được đối chiếu nguyên văn, ghi đúng người nói và đúng nguồn.
+☐ Nội dung phỏng vấn / bài báo được diễn giải, không giả thành lời nói của MCK hoặc thành viên ê-kíp.
+☐ Các track được xếp theo chapter đều có nhãn “editorial selection”, không gọi là phân chương chính thức.
+☐ Đã kiểm tra tracklist, tên featuring và credit theo nguồn chính thức ở thời điểm xuất bản.
+☐ Đã xin phép / kiểm tra quyền sử dụng ảnh, artwork, screenshot MV và hình từ website nguồn.
+☐ Đã thêm nguồn, image credit, tác giả nội dung và ngày xuất bản của E-magazine.
+KẾT LUẬN BIÊN TẬP
+Trục kể chuyện nên đi từ MCK và những lựa chọn cá nhân → HVL và tập thể sáng tạo → ba chương PAIN / CHAOS / FREEDOM → quá trình làm album và thế giới thị giác. Giữ dữ kiện chắc, còn chất anti-art thể hiện qua hình ảnh, typography và nhịp bố cục.

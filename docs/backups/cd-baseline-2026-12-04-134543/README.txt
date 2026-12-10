@@ -1,0 +1,1 @@
+Bản CD do Codex thực hiện, lưu trước khi AI khác tiếp nhận. Bao gồm 5 file source CD và 2 file test; không bao gồm asset hoặc phần bố cục chung. Khôi phục các file theo đúng đường dẫn tương đối và chạy build lại.

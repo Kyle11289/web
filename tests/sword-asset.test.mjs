@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const bytes = readFileSync(new URL('../models/hvl-turnaround-sword.glb', import.meta.url));
+assert.equal(bytes.toString('ascii', 0, 4), 'glTF');
+assert.equal(bytes.readUInt32LE(4), 2);
+assert.equal(bytes.readUInt32LE(8), bytes.length);
+const gltf = JSON.parse(bytes.toString('utf8', 20, 20 + bytes.readUInt32LE(12)));
+const steel = gltf.materials.find(m => m.name.startsWith('Black steel'));
+assert.equal(steel.pbrMetallicRoughness.metallicFactor ?? 1, 1);
+assert.ok(steel.pbrMetallicRoughness.roughnessFactor < .35);
+const albedo = gltf.textures[steel.pbrMetallicRoughness.baseColorTexture.index].source;
+const normal = gltf.textures[steel.normalTexture.index].source;
+assert.notEqual(albedo, normal, 'A grayscale photo must not be exported as a normal map');
+const positions = gltf.meshes.flatMap(m => m.primitives.map(p => gltf.accessors[p.attributes.POSITION]));
+const dimensions = [0, 1, 2].map(i => Math.max(...positions.map(p => p.max[i])) - Math.min(...positions.map(p => p.min[i])));
+assert.ok(dimensions[1] > 9 && dimensions[1] / dimensions[0] > 9, 'Keep the reference long, narrow blade');
+assert.ok(dimensions[2] > .3, 'The sword needs real volume, not an image plane');
+assert.ok(bytes.length < 8_000_000, 'Keep the interactive model suitable for the web');
+console.log('Sword GLB: valid 3D volume, reference proportions, metal and independent PBR maps.');

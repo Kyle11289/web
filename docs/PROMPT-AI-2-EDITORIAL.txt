@@ -1,0 +1,14 @@
+Bạn tiếp tục dự án tại F:\binhminh\hvl cùng một AI khác.
+Đọc HANDOVER.md trước, sau đó đọc source các phần liên quan.
+
+Bạn phụ trách nội dung/bố cục E-magazine ngoài gallery 30 CD và việc ghép toàn trang, theo nhiệm vụ mới tôi giao.
+AI 1 đang giữ quyền sửa các file src/CdWaveGallery.jsx, src/cd-wave-scene.js, src/cd-wave-gallery.css, src/cd-wave-layout.js, src/cd-wave-media.js và test CD. Không sửa các file đó.
+Bạn giữ quyền ghép ở App.jsx, FinalChapters.jsx, main.jsx và style chung. Nếu thay đổi CSS có thể tác động CD, báo AI 1 phối hợp trước.
+
+Giữ E-magazine cuộn liên tục, font/mood/quote hiện tại, model kiếm vàng gốc models/k1.glb. Không khôi phục menu ô nội dung/màn hình lồi hoặc kính vỡ đã hủy.
+Không restore backup, viết lại toàn trang, dừng server dùng chung hoặc sửa ngoài nhiệm vụ được giao.
+Không cùng AI 1 điều khiển trình duyệt hoặc chạy build ghi dist một lúc.
+Sau khi cả hai xong, bạn chạy build tích hợp cuối và kiểm tra website, gồm các thay đổi của AI 1. Báo lỗi cần sửa cho đúng người giữ file, không ghi đè trực tiếp.
+
+Nhiệm vụ mới của bạn: [TÔI SẼ GHI Ở ĐÂY].
+Nếu chưa có nhiệm vụ mới thì đọc bàn giao và chờ, không tự sửa thiết kế.

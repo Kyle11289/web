@@ -1,0 +1,15 @@
+.cd-wave-gallery{--cd-dark:0;position:relative;color:color-mix(in srgb,#171719,#f4f0e9 calc(var(--cd-dark)*100%));margin:clamp(32px,5vw,72px) 0 80px;isolation:isolate}
+.cd-wave-gallery::before{content:"";position:absolute;inset:-18vh calc(-7vw - 2px);z-index:-1;background:linear-gradient(transparent,#08090a 18%,#08090a 82%,transparent);opacity:var(--cd-dark);pointer-events:none}
+.cd-wave-canvas{height:clamp(540px,54vw,780px);width:100%;position:relative;outline-offset:6px;touch-action:pan-y;cursor:grab;overflow:hidden}
+.cd-wave-canvas canvas{display:block;width:100%;height:100%;touch-action:pan-y}
+.cd-wave-canvas.is-pointer{cursor:pointer}.cd-wave-canvas.is-grabbing{cursor:grabbing}
+.cd-wave-fallback{position:absolute;inset:70px 20px 40px;display:grid;place-content:center;justify-items:center;gap:20px;text-align:center;font:14px/1.5 Arial,sans-serif}
+.cd-wave-fallback img{width:min(300px,65vw);height:auto}.cd-wave-fallback span{max-width:45ch}
+.cd-wave-caption{padding:24px 0 40px;position:relative;z-index:2;pointer-events:none}
+#root .cd-wave-caption h3{font:400 clamp(27px,3vw,44px)/1.1 'HVL Anton',sans-serif;letter-spacing:0;text-transform:uppercase;margin:0;max-width:28ch;color:inherit}
+#root .track-archive .archive-workspace{display:block}
+#root .track-archive .archive-track-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+#root .track-archive .archive-intro{max-width:44em}
+.cd-wave-gallery :focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:900px){#root .track-archive .archive-track-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd-wave-canvas{height:520px}.cd-wave-caption{padding:20px 0 32px}#root .track-archive .archive-track-list{grid-template-columns:1fr}}

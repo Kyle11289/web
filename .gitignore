@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist.zip
+.single-build-tmp/
+
+# Exported deliverables & local backups
+HVL-E-MAGAZINE.html
+HVL-E-MAGAZINE.pdf
+back up cho antigravity/
+.impeccable/
+khung cuối.png
+
+# Heavy MV videos (exceed GitHub 100MB/file & 2GB push limits)
+# Keep lightweight animation assets used by #making-hvl
+videos/*.mp4
+videos/*.webm
+videos/web/*.mp4
+videos/web/*.webm
+!videos/dam-chan.webm
+!videos/wall-crack-green.mp4

@@ -1,0 +1,59 @@
+.chapter-scroll { background: var(--black, #080808); }
+.pain-project:has(> .chapter-scroll) { overflow: clip; }
+.chapter-scroll-title {
+    padding: 88px 24px 64px;
+    color: var(--white, #f1eee8);
+    text-align: center;
+}
+.chapter-scroll-title h2 {
+    margin: 0;
+    font: 400 var(--hvl-heading-size, 4rem) / 1.18 'Viaoda Libre', serif;
+    text-wrap: balance;
+}
+.chapter-scroll-title p { margin: 20px 0 0; font-size: 14px; line-height: 1.6; color: #bcb5ad; }
+.chapter-scroll-media > :is(.pain-project-hero, .chaos-360, .freedom-cover) {
+    width: 100%;
+    height: 100svh;
+    min-height: 0;
+}
+.chapter-scroll-media .freedom-cover-title { display: none; }
+.chapter-scroll-media .pain-cover-video { opacity: 1; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .chapter-scroll.is-scroll-enhanced { height: 190svh; }
+    .chapter-scroll.is-scroll-enhanced .chapter-scroll-stage {
+        position: sticky;
+        top: 0;
+        height: 100svh;
+        overflow: clip;
+        isolation: isolate;
+    }
+    .is-scroll-enhanced .chapter-scroll-title {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0 24px 16svh;
+        transform: translateY(calc(var(--chapter-progress, 0) * -70svh));
+        opacity: var(--chapter-title-opacity, 1);
+        pointer-events: none;
+    }
+    .is-scroll-enhanced .chapter-scroll-media {
+        position: absolute;
+        inset: 0;
+        transform: translateY(calc((1 - var(--chapter-progress, 0)) * 64svh))
+            scale(calc(.68 + var(--chapter-progress, 0) * .32));
+        transform-origin: center;
+    }
+    .chapter-scroll.is-scroll-active :is(.chapter-scroll-media, .chapter-scroll-title) { will-change: transform; }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+    .chapter-scroll.is-scroll-enhanced { height: 165svh; }
+    .is-scroll-enhanced .chapter-scroll-media {
+        transform: translateY(calc((1 - var(--chapter-progress, 0)) * 64svh))
+            scale(calc(.84 + var(--chapter-progress, 0) * .16));
+    }
+}

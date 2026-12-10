@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'HVL Calligraphy';
+    src: url('../fonts/PinyonScript-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'HVL Anton';
+    src: url('../fonts/Anton-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'HVL Cormorant';
+    src: url('../fonts/CormorantGaramond-Variable.ttf') format('truetype');
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+#root .hvl-panel { --hvl-heading-size: clamp(42px, 6.7vw, 96px); }
+#root .hvl-panel h2,
+#root .timeline-card h3,
+#root .pain-track-heading h3,
+#root .ending-section > h3 {
+    font-family: 'HVL Anton', sans-serif;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -.02em;
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .ending-copy) {
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(22px, 1.9vw, 28px);
+    line-height: 1.55;
+}
+#root :is(.pain-editorial-text, .chaos-editorial-copy, .ending-copy) p {
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+}
+#root .intro-manifesto .intro-text {
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 3vw, 44px);
+    line-height: 1.35;
+    max-width: 44ch;
+}
+#root .timeline-card p,
+#root .closing-line {
+    font-family: 'HVL Cormorant', serif;
+    font-weight: 500;
+    font-size: clamp(22px, 1.8vw, 27px);
+    line-height: 1.5;
+}

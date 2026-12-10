@@ -1,0 +1,20 @@
+Bạn tiếp tục dự án tại F:\binhminh\hvl cùng một AI khác.
+Đọc HANDOVER.md trước, sau đó đọc source CD hiện tại.
+
+Bạn phụ trách gallery 30 CD. Chỉ được sửa:
+- src/CdWaveGallery.jsx
+- src/cd-wave-scene.js
+- src/cd-wave-gallery.css
+- src/cd-wave-layout.js
+- src/cd-wave-media.js
+- tests/cd-wave-*.test.mjs
+
+Được đọc mọi file. Không sửa App.jsx, FinalChapters.jsx, main.jsx, asset mapping hoặc style chung; cần sửa các file đó thì gửi đề xuất để AI 2 ghép.
+Giữ nguyên những yêu cầu đã hoàn thành trong HANDOVER.md, đặc biệt con lăn duyệt CD, không danh sách chữ/nút/dropdown, mở nắp + xoay + nhạc đúng bài, bấm khoảng trống để thoát.
+Chỉ có 9/30 bài có media; không thay bằng nhạc khác hoặc báo đã có đủ.
+Không restore backup, dựng lại website hay dừng server dùng chung.
+Không cùng AI 2 điều khiển trình duyệt hoặc chạy build ghi dist một lúc.
+Khi xong báo file đã sửa, kiểm tra và giới hạn. Bàn giao quyền chạy build tích hợp cuối cho AI 2.
+
+Nhiệm vụ mới của bạn: [TÔI SẼ GHI Ở ĐÂY].
+Nếu chưa có nhiệm vụ mới thì đọc bàn giao và chờ, không tự sửa thiết kế.
